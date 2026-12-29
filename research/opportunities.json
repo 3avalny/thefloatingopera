@@ -1,0 +1,797 @@
+[
+  {
+    "id": "opera-colorado-singer-2027",
+    "org": "Opera Colorado",
+    "city": "Denver|Денвер",
+    "country": "US",
+    "region": "NA",
+    "zone": "America/Denver",
+    "roles": [
+      "singer"
+    ],
+    "kinds": [
+      "yap",
+      "audition"
+    ],
+    "title": "Artist in Residence – singer|Артист в резиденции — вокалист",
+    "deadline": "2027-01-03",
+    "url": "https://www.operacolorado.org/education/artist-in-residence-program/artist-in-residence-program-auditions/",
+    "pay": "",
+    "fee": "",
+    "requirements": "No age limit; must be eligible to work in the United States. CV, repertoire list, two references, headshot and two videos.|Без возрастного ограничения; обязательно право на работу в США. Резюме, репертуар, две рекомендации, фото и два видео.",
+    "description": "September 2027–May 2028. Audition 6 February in Denver; virtual audition by invitation. Principal, cover, touring and outreach work.|Сентябрь 2027 — май 2028. Прослушивание 6 февраля в Денвере; онлайн по приглашению. Сольные партии, замены, гастроли и образовательные проекты.",
+    "season": "2027/28",
+    "voices": [],
+    "types": [
+      "solo"
+    ],
+    "checked": "2026-12-29",
+    "brief": "US work eligibility required|Требуется право на работу в США",
+    "eligibility": "Must be eligible to work in the USA|Требуется право на работу в США"
+  },
+  {
+    "id": "lyric-arts-france-conductors-2027",
+    "org": "Lyric Arts France",
+    "city": "Villefranche-de-Rouergue|Вильфранш-де-Руэрг",
+    "country": "FR",
+    "region": "EU",
+    "zone": "Europe/Paris",
+    "roles": [
+      "conductor"
+    ],
+    "kinds": [
+      "yap",
+      "audition"
+    ],
+    "title": "Young Artist Programme – assistant conductor|Программа молодых артистов — ассистент дирижёра",
+    "deadline": "2027-01-05",
+    "url": "https://lyricartsfrance.org/en/young-artist-program/application-process",
+    "pay": "",
+    "fee": "US$30 application; check tuition|Взнос 30 $; стоимость обучения уточнить",
+    "requirements": "Apply via YAP Tracker; prepare evidence of prior experience for interview.|Заявка через YAP Tracker; подготовить документы об опыте для собеседования.",
+    "description": "Summer programme with opera productions; interview arranged individually.|Летняя программа с оперными постановками; индивидуальное собеседование.",
+    "season": "2027",
+    "voices": [],
+    "types": [],
+    "checked": "2026-12-29",
+    "brief": "Published deadline · possible late acceptance|Объявленный срок · возможен поздний приём"
+  },
+  {
+    "id": "lyric-arts-france-pianists-2027",
+    "org": "Lyric Arts France",
+    "city": "Villefranche-de-Rouergue|Вильфранш-де-Руэрг",
+    "country": "FR",
+    "region": "EU",
+    "zone": "Europe/Paris",
+    "roles": [
+      "pianist"
+    ],
+    "kinds": [
+      "yap",
+      "audition"
+    ],
+    "title": "Young Artist Programme – coach/accompanist|Программа молодых артистов — концертмейстер",
+    "deadline": "2027-01-05",
+    "url": "https://lyricartsfrance.org/en/young-artist-program/application-process",
+    "pay": "",
+    "fee": "US$30 application; check tuition|Взнос 30 $; стоимость обучения уточнить",
+    "requirements": "Prepare specified Strauss and Puccini excerpts and a French aria.|Подготовить фрагменты Штрауса и Пуччини и французскую арию.",
+    "description": "Application via YAP Tracker, interview or audition arranged individually.|Заявка через YAP Tracker, индивидуальная договорённость о собеседовании или прослушивании.",
+    "season": "2027",
+    "voices": [],
+    "types": [],
+    "checked": "2026-12-29",
+    "brief": "Published deadline · possible late acceptance|Объявленный срок · возможен поздний приём"
+  },
+  {
+    "id": "lyric-arts-france-singers-2027",
+    "org": "Lyric Arts France",
+    "city": "Villefranche-de-Rouergue|Вильфранш-де-Руэрг",
+    "country": "FR",
+    "region": "EU",
+    "zone": "Europe/Paris",
+    "roles": [
+      "singer"
+    ],
+    "kinds": [
+      "yap",
+      "audition"
+    ],
+    "title": "Young Artist Programme – singer|Программа молодых артистов — певец",
+    "deadline": "2027-01-05",
+    "url": "https://lyricartsfrance.org/en/young-artist-program/application-process",
+    "pay": "",
+    "fee": "US$30 application + $3,500 tuition; housing $1,100 optional|Взнос 30 $ + обучение 3 500 $; жильё 1 100 $ по желанию",
+    "requirements": "Three contrasting aria videos including one in French.|Три контрастных видео арий, одна на французском.",
+    "description": "Summer programme with opera productions and training; apply on YAP Tracker.|Летняя программа с оперными постановками и обучением; заявка через YAP Tracker.",
+    "season": "2027",
+    "voices": [],
+    "types": [
+      "solo"
+    ],
+    "checked": "2026-12-29",
+    "brief": "Fees · scholarships available|Платная программа · есть стипендии"
+  },
+  {
+    "id": "estonian-chorus-baritone-2027",
+    "org": "Estonian National Opera",
+    "city": "Tallinn|Таллин",
+    "country": "EE",
+    "region": "EU",
+    "zone": "Europe/Tallinn",
+    "roles": [
+      "singer"
+    ],
+    "kinds": [
+      "job",
+      "audition"
+    ],
+    "title": "Baritone chorus post|Баритон в хор оперы",
+    "deadline": "2027-01-06",
+    "url": "https://opera.ee/en/about-us/meist/vacant-positions/",
+    "pay": "",
+    "fee": "",
+    "requirements": "Vocal training, musical education and strong sight-reading.|Музыкальное и вокальное образование, уверенное чтение с листа.",
+    "description": "Full-time fixed-term employment. Submit CV and video of one aria; live selection on 10 February 2027.|Срочный контракт, полная занятость. Резюме и видео одной арии; очный отбор 10 февраля 2027.",
+    "season": "2027",
+    "voices": [
+      "baritone"
+    ],
+    "types": [
+      "chorus"
+    ],
+    "checked": "2026-12-29",
+    "brief": "Full-time · video preselection|Полная занятость · видеоотбор"
+  },
+  {
+    "id": "estonian-chorus-tenor-2027",
+    "org": "Estonian National Opera",
+    "city": "Tallinn|Таллин",
+    "country": "EE",
+    "region": "EU",
+    "zone": "Europe/Tallinn",
+    "roles": [
+      "singer"
+    ],
+    "kinds": [
+      "job",
+      "audition"
+    ],
+    "title": "Tenor chorus post|Тенор в хор оперы",
+    "deadline": "2027-01-06",
+    "url": "https://opera.ee/en/about-us/meist/vacant-positions/",
+    "pay": "",
+    "fee": "",
+    "requirements": "Vocal training, musical education and strong sight-reading.|Музыкальное и вокальное образование, уверенное чтение с листа.",
+    "description": "Full-time fixed-term employment. Submit CV and video of one aria; live selection on 10 February 2027.|Срочный контракт, полная занятость. Резюме и видео одной арии; очный отбор 10 февраля 2027.",
+    "season": "2027",
+    "voices": [
+      "tenor"
+    ],
+    "types": [
+      "chorus"
+    ],
+    "checked": "2026-12-29",
+    "brief": "Full-time · video preselection|Полная занятость · видеоотбор"
+  },
+  {
+    "id": "polish-opera-studio-pianists-2027",
+    "org": "Polish National Opera",
+    "city": "Warsaw|Варшава",
+    "country": "PL",
+    "region": "EU",
+    "zone": "Europe/Warsaw",
+    "roles": [
+      "pianist"
+    ],
+    "kinds": [
+      "yap",
+      "audition"
+    ],
+    "title": "International Opera Studio – collaborative pianist|Международная оперная студия — концертмейстер",
+    "deadline": "2027-01-06T23:59:00+01:00",
+    "url": "https://teatrwielki.pl/en/the-theatre/news-view/studio-operowe-trwa-nabor/",
+    "pay": "Monthly stipend|Ежемесячная стипендия",
+    "fee": "No application fee|Без взноса",
+    "requirements": "Official rules: born no earlier than 1 September 1998; all nationalities except individuals subject to EU or Polish sanctions. CV, photo, 2–4 videos accompanying singers.|По регламенту: дата рождения не ранее 01.09.1998; любое гражданство, кроме лиц под санкциями ЕС или Польши. Резюме, фото, 2–4 видео с певцами.",
+    "description": "September 2027–June 2028. Audition dates differ between the notice (24–25 January) and PDF (25–26 January); confirm with organiser. Apply via YAP Tracker.|Сентябрь 2027 — июнь 2028. Даты прослушивания различаются: 24–25 января на странице, 25–26 января в регламенте; уточнить у театра. Заявка через YAP Tracker.",
+    "season": "2027/28",
+    "voices": [],
+    "types": [],
+    "checked": "2026-12-29",
+    "brief": "Born from 1 Sep 1998 · sanctions restriction|Рожд. с 01.09.1998 · лица под санкциями ЕС/Польши не допускаются",
+    "eligibility": "Individuals subject to EU or Polish sanctions cannot apply; candidates cover their visa costs.|Лица под санкциями ЕС или Польши не допускаются; визовые расходы за свой счёт."
+  },
+  {
+    "id": "polish-opera-studio-singers-2027",
+    "org": "Polish National Opera",
+    "city": "Warsaw|Варшава",
+    "country": "PL",
+    "region": "EU",
+    "zone": "Europe/Warsaw",
+    "roles": [
+      "singer"
+    ],
+    "kinds": [
+      "yap",
+      "audition"
+    ],
+    "title": "International Opera Studio – singer|Международная оперная студия — певец",
+    "deadline": "2027-01-06T23:59:00+01:00",
+    "url": "https://teatrwielki.pl/en/the-theatre/news-view/studio-operowe-trwa-nabor/",
+    "pay": "Monthly stipend|Ежемесячная стипендия",
+    "fee": "No application fee|Без взноса",
+    "requirements": "Official rules: born no earlier than 1 September 1998; all nationalities except individuals subject to EU or Polish sanctions. CV, photo, two contrasting aria videos.|По регламенту: дата рождения не ранее 01.09.1998; любое гражданство, кроме лиц под санкциями ЕС или Польши. Резюме, фото, два контрастных видео арий.",
+    "description": "September 2027–June 2028 with a monthly stipend. Prepare 4–5 arias (including Mozart and Italian, French and German repertoire); live auditions 24–26 January. Apply via YAP Tracker.|Сентябрь 2027 — июнь 2028, ежемесячная стипендия. Подготовить 4–5 арий, включая Моцарта и итальянский, французский, немецкий репертуар; прослушивания 24–26 января. Заявка через YAP Tracker.",
+    "season": "2027/28",
+    "voices": [],
+    "types": [
+      "solo"
+    ],
+    "checked": "2026-12-29",
+    "brief": "Born from 1 Sep 1998 · sanctions restriction|Рожд. с 01.09.1998 · лица под санкциями ЕС/Польши не допускаются",
+    "eligibility": "Individuals subject to EU or Polish sanctions cannot apply; candidates cover their visa costs.|Лица под санкциями ЕС или Польши не допускаются; визовые расходы за свой счёт."
+  },
+  {
+    "id": "dijon-chorus-alto-1-2027",
+    "org": "Opéra de Dijon",
+    "city": "Dijon|Дижон",
+    "country": "FR",
+    "region": "EU",
+    "zone": "Europe/Paris",
+    "roles": [
+      "singer"
+    ],
+    "kinds": [
+      "job",
+      "audition"
+    ],
+    "title": "Alto (Principal Alto I capability) – opera chorus|Альт (возможность исполнять партию первого альта) в хор оперы",
+    "deadline": "2027-01-08",
+    "url": "https://opera-dijon.fr/en/jobs/",
+    "pay": "",
+    "fee": "",
+    "requirements": "Alto (Principal Alto I capability); see the official role notice.|Альт (возможность исполнять партию первого альта); условия в объявлении для соответствующей партии.",
+    "description": "Permanent full-time post, 35 hours weekly; starts 1 March 2027. Audition 1 or 8 February.|Бессрочный контракт, 35 часов в неделю, с 1 марта 2027. Прослушивание 1 или 8 февраля.",
+    "season": "2027",
+    "voices": [
+      "alto"
+    ],
+    "types": [
+      "chorus"
+    ],
+    "checked": "2026-12-29",
+    "brief": "Permanent · full-time|Постоянная работа · полная занятость"
+  },
+  {
+    "id": "dijon-chorus-bass-baritone-2027",
+    "org": "Opéra de Dijon",
+    "city": "Dijon|Дижон",
+    "country": "FR",
+    "region": "EU",
+    "zone": "Europe/Paris",
+    "roles": [
+      "singer"
+    ],
+    "kinds": [
+      "job",
+      "audition"
+    ],
+    "title": "Bass-baritone – opera chorus|Бас-баритон в хор оперы",
+    "deadline": "2027-01-08",
+    "url": "https://opera-dijon.fr/en/jobs/",
+    "pay": "",
+    "fee": "",
+    "requirements": "Bass-baritone; see the official role notice.|Бас-баритон; условия в объявлении для соответствующей партии.",
+    "description": "Permanent full-time post, 35 hours weekly; starts 1 March 2027. Audition 2 or 9 February.|Бессрочный контракт, 35 часов в неделю, с 1 марта 2027. Прослушивание 2 или 9 февраля.",
+    "season": "2027",
+    "voices": [
+      "bassbaritone"
+    ],
+    "types": [
+      "chorus"
+    ],
+    "checked": "2026-12-29",
+    "brief": "Permanent · full-time|Постоянная работа · полная занятость"
+  },
+  {
+    "id": "dijon-chorus-soprano-2-2027",
+    "org": "Opéra de Dijon",
+    "city": "Dijon|Дижон",
+    "country": "FR",
+    "region": "EU",
+    "zone": "Europe/Paris",
+    "roles": [
+      "singer"
+    ],
+    "kinds": [
+      "job",
+      "audition"
+    ],
+    "title": "Second soprano – opera chorus|Второе сопрано в хор оперы",
+    "deadline": "2027-01-08",
+    "url": "https://opera-dijon.fr/en/jobs/",
+    "pay": "",
+    "fee": "",
+    "requirements": "Second soprano; see the official role notice.|Второе сопрано; условия в объявлении для соответствующей партии.",
+    "description": "Permanent full-time post, 35 hours weekly; starts 1 March 2027. Audition 1 or 8 February.|Бессрочный контракт, 35 часов в неделю, с 1 марта 2027. Прослушивание 1 или 8 февраля.",
+    "season": "2027",
+    "voices": [
+      "soprano"
+    ],
+    "types": [
+      "chorus"
+    ],
+    "checked": "2026-12-29",
+    "brief": "Permanent · full-time|Постоянная работа · полная занятость"
+  },
+  {
+    "id": "dijon-chorus-tenor-2-2027",
+    "org": "Opéra de Dijon",
+    "city": "Dijon|Дижон",
+    "country": "FR",
+    "region": "EU",
+    "zone": "Europe/Paris",
+    "roles": [
+      "singer"
+    ],
+    "kinds": [
+      "job",
+      "audition"
+    ],
+    "title": "Tenor (Second Tenor capability) – opera chorus|Тенор (возможность исполнять партию второго тенора) в хор оперы",
+    "deadline": "2027-01-08",
+    "url": "https://opera-dijon.fr/en/jobs/",
+    "pay": "",
+    "fee": "",
+    "requirements": "Tenor (Second Tenor capability); see the official role notice.|Тенор (возможность исполнять партию второго тенора); условия в объявлении для соответствующей партии.",
+    "description": "Permanent full-time post, 35 hours weekly; starts 1 March 2027. Audition 2 or 9 February.|Бессрочный контракт, 35 часов в неделю, с 1 марта 2027. Прослушивание 2 или 9 февраля.",
+    "season": "2027",
+    "voices": [
+      "tenor"
+    ],
+    "types": [
+      "chorus"
+    ],
+    "checked": "2026-12-29",
+    "brief": "Permanent · full-time|Постоянная работа · полная занятость"
+  },
+  {
+    "id": "verbier-conducting-2027",
+    "org": "Verbier Festival",
+    "city": "Verbier|Вербье",
+    "country": "CH",
+    "region": "Europe",
+    "zone": "Europe/Zurich",
+    "roles": [
+      "conductor"
+    ],
+    "kinds": [
+      "yap"
+    ],
+    "title": "Conducting Fellowship|Стипендиальная программа дирижёров",
+    "deadline": "2027-01-11",
+    "url": "https://verbierfestival.com/en/academy/conducting/conducting-guidelines/",
+    "pay": "",
+    "fee": "€75 application (some waivers)|Взнос 75 € (есть исключения)",
+    "requirements": "Aged 25–35 on 1 July 2027, any nationality. Two unedited live performance/rehearsal videos.|25–35 лет на 1 июля 2027, любое гражданство. Два немонтированных видео выступлений или репетиций.",
+    "description": "Summer session 1 July–2 August; apply via Acceptd. Fellows receive tuition scholarship, housing, lunch and dinner; travel not covered.|Сессия 1 июля — 2 августа; заявки через Acceptd. Обучение, жильё, обед и ужин покрываются; дорога за свой счёт.",
+    "season": "2027",
+    "voices": [],
+    "types": [],
+    "checked": "2026-12-29",
+    "brief": "All nationalities · 25–35|Все страны · 25–35 лет",
+    "funding": "Full tuition and housing; lunch and dinner|Обучение, жильё, обеды и ужины"
+  },
+  {
+    "roles": [
+      "singer"
+    ],
+    "kinds": [
+      "audition"
+    ],
+    "pay": "",
+    "fee": "",
+    "voices": [],
+    "types": [
+      "chorus"
+    ],
+    "checked": "2026-12-29",
+    "season": "2027",
+    "id": "glyndebourne-carmen-children-2027",
+    "org": "Glyndebourne",
+    "city": "Lewes|Льюис",
+    "country": "GB",
+    "region": "UK",
+    "zone": "Europe/London",
+    "title": "Carmen – children's chorus auditions|«Кармен» — прослушивания в детский хор",
+    "deadline": "2027-01-11T09:00:00Z",
+    "url": "https://www.glyndebourne.com/take-part/festival-2027-carmen-auditions/",
+    "requirements": "Aged 9–13 on 30 January 2027, living within 25 miles of Glyndebourne; additional eligibility on the notice.|9–13 лет на 30.01.2027, проживание в радиусе 25 миль от Глайндборна; дополнительные условия в объявлении.",
+    "description": "Auditions for the children's chorus in the 2027 festival production of Carmen; applicants must be available for rehearsals and performances.|Отбор в детский хор постановки «Кармен» на фестивале 2027; необходимо посещать репетиции и выступления.",
+    "brief": "Ages 9–13 · local residents only|9–13 лет · только местные жители",
+    "eligibility": "Must live within 25 miles of Glyndebourne|Проживание не далее 25 миль от Глайндборна",
+    "hold": true
+  },
+  {
+    "id": "cascais-opera-competition-2027",
+    "org": "Cascais Ópera",
+    "city": "Cascais / Lisbon|Кашкайш / Лиссабон",
+    "country": "PT",
+    "region": "EU",
+    "zone": "Europe/Lisbon",
+    "roles": [
+      "singer"
+    ],
+    "kinds": [
+      "competition"
+    ],
+    "title": "International Vocal Competition|Международный оперный конкурс",
+    "deadline": "2027-01-12T23:59:00Z",
+    "url": "https://cascaisopera.com/how-to-apply/",
+    "pay": "€12,000 Grand Prix|Гран-при 12 000 €",
+    "fee": "€75 application + €50 participation if selected|75 € заявка + 50 € при участии",
+    "requirements": "All nationalities, ages 18–32; born no earlier than 14 June 1994 and 18 by 4 June 2027. Apply via Muvac.|Любое гражданство, 18–32 года; родившиеся не ранее 14.06.1994 и достигшие 18 лет к 04.06.2027. Заявка через Muvac.",
+    "description": "Live competition 4–13 June; selection results 1 March. Masterclasses, feedback and concert opportunities.|Очный конкурс 4–13 июня; результаты отбора 1 марта. Мастер-классы, обратная связь и концерты.",
+    "season": "2027",
+    "voices": [],
+    "types": [
+      "solo"
+    ],
+    "checked": "2026-12-29",
+    "brief": "18–32 · all voice types|18–32 года · все голоса",
+    "rounds": "First round, semifinal, final|Первый тур, полуфинал, финал",
+    "prizes": "€12,000 Grand Prix; two €8,500 first prizes, €5,000 second, €3,500 third; special awards and contracts|Гран-при 12 000 €, две I премии по 8 500 €, II 5 000 €, III 3 500 €; специальные награды и контракты",
+    "jury": "Sergei Leiferkus (chair), Beata Klatka, Fredrik Andersson, Jennifer Larmore, João Aboim, Karen Stone, Luiz Malheiro|Сергей Лейферкус (председатель), Беата Клатка, Фредрик Андерссон, Дженнифер Лармор, Жуан Абоим, Карен Стоун, Луиз Малейро"
+  },
+  {
+    "id": "pmf-conducting-academy-2027",
+    "org": "Pacific Music Festival",
+    "city": "Sapporo|Саппоро",
+    "country": "JP",
+    "region": "Asia",
+    "zone": "Asia/Tokyo",
+    "roles": [
+      "conductor"
+    ],
+    "kinds": [
+      "yap",
+      "audition"
+    ],
+    "title": "Conducting Academy|Академия дирижирования",
+    "deadline": "2027-01-13T12:00:00+09:00",
+    "url": "https://www.pmf.or.jp/en/audition/index-conducting.html",
+    "pay": "",
+    "fee": "US$35 application|Взнос 35 $",
+    "requirements": "Aged 21–29 on 1 July 2027; video audition via Acceptd.|21–29 лет на 1 июля 2027; видеоотбор через Acceptd.",
+    "description": "Teaching with David Robertson; rehearsal and performance with PMF Orchestra. Travel and accommodation covered; participants pay visa costs when applicable.|Занятия с Дэвидом Робертсоном, репетиции и выступление с оркестром PMF. Проезд и жильё покрываются; визовые расходы при необходимости оплачивает участник.",
+    "season": "2027",
+    "voices": [],
+    "types": [],
+    "checked": "2026-12-29",
+    "brief": "21–29 · funding available|21–29 лет · расходы покрываются",
+    "funding": "Tuition, flights, accommodation and meals or stipend|Обучение, перелёт, жильё и питание или стипендия",
+    "eligibility": "Visa application costs borne by participant if needed|Визовые расходы участник оплачивает сам"
+  },
+  {
+    "id": "komische-oper-repetiteur-2027",
+    "org": "Komische Oper Berlin",
+    "city": "Berlin|Берлин",
+    "country": "DE",
+    "region": "EU",
+    "zone": "Europe/Berlin",
+    "roles": [
+      "pianist"
+    ],
+    "kinds": [
+      "job",
+      "yap",
+      "audition"
+    ],
+    "title": "Opera Studio Répétiteur|Концертмейстер оперной студии",
+    "deadline": "2027-01-17",
+    "url": "https://kob-6a25.kxcdn.com/entdecken/jobs/",
+    "pay": "Normalvertrag Bühne|По коллективному договору Normalvertrag Bühne",
+    "fee": "",
+    "requirements": "Submit CV; auditions include solo piano, singing while playing and sight-reading.|Резюме; на прослушивании сольная пьеса, пение с игрой и чтение с листа.",
+    "description": "Two-year full-time contract, collective stage agreement. Invited audition 23–24 February; travel and lodging not covered.|Двухлетний контракт, полная занятость, оплата по театральному коллективному договору. Прослушивания 23–24 февраля по приглашению; дорога и жильё не оплачиваются.",
+    "season": "2027/29",
+    "voices": [],
+    "types": [],
+    "checked": "2026-12-29",
+    "brief": "Two-year paid contract|Оплачиваемый контракт на два года"
+  },
+  {
+    "id": "opera-lucca-pianists-2027",
+    "org": "Opera Lucca",
+    "city": "Lucca|Лукка",
+    "country": "IT",
+    "region": "EU",
+    "zone": "Europe/Rome",
+    "roles": [
+      "pianist"
+    ],
+    "kinds": [
+      "yap",
+      "audition"
+    ],
+    "title": "Collaborative pianist / fellowship|Концертмейстер / стипендиальная программа",
+    "deadline": "2027-01-24",
+    "url": "https://www.operalucca.org/apply",
+    "pay": "",
+    "fee": "US$30 application; programme tuition from US$4,400 (scholarships/assistantships available)|Заявка 30 $; обучение от 4 400 $ (есть стипендии/ассистентские места)",
+    "requirements": "Two contrasting video examples, preferably Italian opera; instrumental collaboration also accepted for standard audition.|Два контрастных видео, желательно итальянская опера; для обычного отбора допускается ансамбль с инструменталистом.",
+    "description": "For fellowship submit specified La bohème excerpts, CV and recommendation. Apply with recordings and form.|Для стипендии — указанные фрагменты «Богемы», резюме и рекомендация. Заявка с видео и анкетой.",
+    "season": "2027",
+    "voices": [],
+    "types": [],
+    "checked": "2026-12-29",
+    "brief": "Standard and fellowship track|Обычный и стипендиальный отбор"
+  },
+  {
+    "id": "opera-lucca-singers-2027",
+    "org": "Opera Lucca",
+    "city": "Lucca|Лукка",
+    "country": "IT",
+    "region": "EU",
+    "zone": "Europe/Rome",
+    "roles": [
+      "singer"
+    ],
+    "kinds": [
+      "yap",
+      "audition"
+    ],
+    "title": "Summer opera programme – singers|Летняя оперная программа — певцы",
+    "deadline": "2027-01-24",
+    "url": "https://www.operalucca.org/apply",
+    "pay": "",
+    "fee": "US$30 application; programme tuition from US$4,400 (scholarships/assistantships available)|Заявка 30 $; обучение от 4 400 $ (есть стипендии/ассистентские места)",
+    "requirements": "Two contrasting video selections, preferably Italian. Role-specific music for La bohème.|Два контрастных видео, желательно на итальянском. Для партий в «Богеме» — указанный репертуар.",
+    "description": "Casting has begun; apply with recordings and form. Confirm programme tuition and available roles at source.|Кастинг начался; заявка с видео и анкетой. Стоимость программы и наличие партий уточняются у организатора.",
+    "season": "2027",
+    "voices": [],
+    "types": [
+      "solo"
+    ],
+    "checked": "2026-12-29",
+    "brief": "Video audition · fee|Видеоотбор · взнос"
+  },
+  {
+    "roles": [
+      "singer"
+    ],
+    "kinds": [
+      "yap",
+      "audition"
+    ],
+    "pay": "",
+    "fee": "",
+    "voices": [],
+    "types": [
+      "solo"
+    ],
+    "checked": "2026-12-29",
+    "season": "2027/29",
+    "id": "scala-academy-singers-2027",
+    "org": "Accademia Teatro alla Scala",
+    "city": "Milan|Милан",
+    "country": "IT",
+    "region": "EU",
+    "zone": "Europe/Rome",
+    "title": "Academy of Lyric Opera 2027–29|Академия оперного вокала 2027–29",
+    "deadline": "2027-01-27",
+    "url": "https://www.yaptracker.com/applications/teatro-alla-scala-academy-2027",
+    "requirements": "Age 18–30, musical and vocal studies certificate, ID, CV, video and recommendation; see admission call.|18–30 лет, документ о музыкальном и вокальном образовании, удостоверение личности, резюме, видео и рекомендация; см. регламент.",
+    "description": "Two-year opera training; auditions expected in Milan 16–20 April. The form asks whether an Italian visa is needed; verify full admission call before publication.|Двухлетняя оперная подготовка, прослушивания ориентировочно 16–20 апреля в Милане. В анкете спрашивают о необходимости визы в Италию; полный регламент проверить перед публикацией.",
+    "brief": "18–30 · verify admission call|18–30 лет · проверить регламент",
+    "hold": true
+  },
+  {
+    "id": "ada-sari-vocal-2027",
+    "org": "Ada Sari International Vocal Artistry Competition",
+    "city": "Nowy Sącz|Новы-Сонч",
+    "country": "PL",
+    "region": "EU",
+    "zone": "Europe/Warsaw",
+    "roles": [
+      "singer"
+    ],
+    "kinds": [
+      "competition"
+    ],
+    "title": "22nd International Vocal Artistry Competition|22-й Международный конкурс вокального искусства",
+    "deadline": "2027-01-31",
+    "url": "https://adasari.pl/en/new/rules-and-regulations-of-the-22nd-ada-sari-international-vocal-artistry-competition",
+    "pay": "€10,000 equivalent first prize|I премия эквивалент 10 000 €",
+    "fee": "",
+    "requirements": "Born after 1 January 1997; voice students and graduates, or exceptional documented achievements with recommendation.|Родившиеся после 1 января 1997; студенты и выпускники вокальных отделений либо подтверждённые достижения и рекомендация.",
+    "description": "15–22 May; video 7–12 minutes including Mozart, recorded after 30 June 2026. Competition includes Polish repertoire and orchestral finale.|15–22 мая; видео 7–12 минут с произведением Моцарта, записанное после 30 июня 2026. Польский репертуар и финал с оркестром.",
+    "season": "2027",
+    "voices": [],
+    "types": [
+      "solo"
+    ],
+    "checked": "2026-12-29",
+    "brief": "Born after 1 Jan 1997|Родившиеся после 01.01.1997",
+    "rounds": "Three stages and song competition|Три тура и конкурс камерной песни",
+    "prizes": "First prize equivalent to €10,000; special awards including best accompanist|I премия эквивалент 10 000 €; специальные премии, в том числе концертмейстеру"
+  },
+  {
+    "id": "vienna-chorus-academy-2027",
+    "org": "Vienna State Opera",
+    "city": "Vienna|Вена",
+    "country": "AT",
+    "region": "EU",
+    "zone": "Europe/Vienna",
+    "roles": [
+      "singer"
+    ],
+    "kinds": [
+      "yap",
+      "audition"
+    ],
+    "title": "Chorus Academy|Академия оперного хора",
+    "deadline": "2027-01-31",
+    "url": "https://www.wiener-staatsoper.at/en/jobs/",
+    "pay": "€1,020 gross/month|1 020 € в месяц до налогов",
+    "fee": "",
+    "requirements": "Recent vocal graduates or final-year vocal students worldwide; all voice types.|Недавние выпускники вокальных отделений или студенты последнего курса; все типы голосов, любые страны.",
+    "description": "Chorus rehearsals, coaching and stage work; possible second season. PDF application by email, recording link preferred; invited auditions expected late March. Travel and lodging for audition not covered.|Хоровые репетиции, коучинг и сценическая практика; возможно продление на сезон. Заявка PDF по email, желательно со ссылкой на запись; очный отбор предположительно в конце марта. Дорога и проживание на прослушивании не оплачиваются.",
+    "season": "2027/28",
+    "voices": [],
+    "types": [
+      "chorus"
+    ],
+    "checked": "2026-12-29",
+    "brief": "All nationalities · stipend|Любые страны · стипендия"
+  },
+  {
+    "id": "lucerne-ammann-conductors-2027",
+    "org": "Luzerner Sinfonieorchester",
+    "city": "Lucerne|Люцерн",
+    "country": "CH",
+    "region": "Europe",
+    "zone": "Europe/Zurich",
+    "roles": [
+      "conductor"
+    ],
+    "kinds": [
+      "competition"
+    ],
+    "title": "Thomas and Doris Ammann Prize for Young Conductors|Премия Томаса и Дорис Амманн молодым дирижёрам",
+    "deadline": "2027-02-28",
+    "url": "https://sinfonieorchester.ch/en/thomas-and-doris-ammann-prize-for-young-conductors/",
+    "pay": "CHF 50,000 first prize|I премия 50 000 CHF",
+    "fee": "",
+    "requirements": "Born on or after 1 March 1990; submit up to three videos via Muvac. Applications can be rejected if Swiss entry permission is virtually certain to be refused.|Родившиеся с 1 марта 1990; до трёх видео через Muvac. Возможен отказ, если разрешение на въезд в Швейцарию почти наверняка не будет выдано.",
+    "description": "Competition 24–27 June; rehearsals in English, three rounds, up to 14 participants.|Конкурс 24–27 июня; репетиции на английском, три тура, до 14 участников.",
+    "season": "2027",
+    "voices": [],
+    "types": [],
+    "checked": "2026-12-29",
+    "brief": "Under 37 · entry permit restriction|До 37 лет · ограничение по въезду",
+    "eligibility": "May reject if Swiss entry permit is unlikely owing to origin or nationality|Возможен отказ из-за невозможности получить разрешение на въезд в Швейцарию в связи со страной происхождения или гражданством",
+    "prizes": "CHF 50,000 / 25,000 / 15,000 plus concerts|50 000 / 25 000 / 15 000 CHF и концерты",
+    "jury": "Fabio Luisi (chair), Numa Bischof Ullmann, Michael Sanderling; more to be announced|Фабио Луизи (председатель), Нума Бишоф Ульманн, Михаэль Зандерлинг; состав будет дополнен",
+    "rounds": "First round, semifinal, final; 24–27 June|Первый тур, полуфинал, финал; 24–27 июня"
+  },
+  {
+    "roles": [
+      "singer"
+    ],
+    "kinds": [
+      "competition"
+    ],
+    "pay": "",
+    "fee": "",
+    "voices": [],
+    "types": [
+      "solo"
+    ],
+    "checked": "2026-12-29",
+    "season": "2027",
+    "id": "tchaikovsky-voice-2027",
+    "org": "International Tchaikovsky Competition",
+    "city": "Moscow / Saint Petersburg|Москва / Санкт-Петербург",
+    "country": "RU",
+    "region": "Europe",
+    "zone": "Europe/Moscow",
+    "title": "18th International Tchaikovsky Competition – voice|XVIII Международный конкурс имени Чайковского — вокал",
+    "deadline": "2027-03-01",
+    "url": "https://tchaikovskycompetition.com/en/about/conditions/",
+    "requirements": "Aged 19–32 on opening day; musicians of any country; previous first-prize winners excluded. Music diploma and video materials required.|19–32 года на открытии конкурса, участники из любой страны; лауреаты I премии прошлых конкурсов не допускаются. Диплом и видеоматериалы.",
+    "description": "24 June–6 July 2027; remote preliminary round and three live rounds. Up to 60 singers selected. Applications in Russian or English.|24 июня — 6 июля 2027; видеоотбор и три очных тура. До 60 вокалистов. Анкета на русском или английском.",
+    "brief": "19–32 · all countries|19–32 года · все страны",
+    "rounds": "Remote selection, three live rounds|Видеоотбор, три очных тура"
+  },
+  {
+    "roles": [
+      "singer"
+    ],
+    "kinds": [
+      "competition"
+    ],
+    "pay": "€9,000 prize fund|Призовой фонд 9 000 €",
+    "fee": "€90 application|Взнос 90 €",
+    "voices": [],
+    "types": [
+      "solo"
+    ],
+    "checked": "2026-12-29",
+    "season": "2027",
+    "id": "zinetti-opera-singing-2027",
+    "org": "Gaetano Zinetti Music Award",
+    "city": "Sanguinetto|Сангвинетто",
+    "country": "IT",
+    "region": "EU",
+    "zone": "Europe/Rome",
+    "title": "International Opera Singing Competition|Международный конкурс оперных певцов",
+    "deadline": "2027-03-22",
+    "url": "https://concorsogaetanozinetti.it/en/cocorso-cantanti-lirici-ing/",
+    "requirements": "All nationalities; born 1987–2009. Separate female and male repertoire categories.|Любое гражданство; годы рождения 1987–2009. Отдельные категории женского и мужского репертуара.",
+    "description": "Selection, live rounds and prize concerts 24–30 May. Prize concerts are a condition for full cash prize payment.|Отбор, очные туры и концерты лауреатов 24–30 мая. Для полной выплаты премии нужны выступления на концертах.",
+    "brief": "18–40 · all nationalities|18–40 лет · все страны",
+    "prizes": "Two sets of €2,000 / €1,000 / €750; additional awards|Два комплекта премий 2 000 / 1 000 / 750 €; дополнительные награды"
+  },
+  {
+    "roles": [
+      "conductor"
+    ],
+    "kinds": [
+      "competition"
+    ],
+    "pay": "",
+    "fee": "€180 application|Взнос 180 €",
+    "voices": [],
+    "types": [],
+    "checked": "2026-12-29",
+    "season": "2027",
+    "id": "toscanini-conducting-2027",
+    "org": "Fondazione Arturo Toscanini",
+    "city": "Parma|Парма",
+    "country": "IT",
+    "region": "EU",
+    "zone": "Europe/Rome",
+    "title": "13th Toscanini Conducting Competition|13-й конкурс дирижёров имени Тосканини",
+    "deadline": "2027-03-31",
+    "url": "https://toscaninicompetition.it/wp-content/uploads/2026/12/REGOLAMENTO_TC_2027_ITA.pdf",
+    "requirements": "All nationalities; born after 10 June 1992. Two references, CV and orchestral conducting video of at least 15 minutes.|Любое гражданство; родившиеся после 10.06.1992. Две рекомендации, резюме и видео дирижирования оркестром не менее 15 минут.",
+    "description": "Apply via Muvac. Official regulations state 31 March; WFIMC listing still says 31 January, so check application portal before relying on either date.|Заявка через Muvac. В официальном регламенте — 31 марта, в каталоге WFIMC — 31 января; перепроверить срок в форме подачи.",
+    "brief": "Date discrepancy · confirm application portal|Разные дедлайны · проверить форму подачи",
+    "jury": "Ruben Jais (chair); four further jurors|Рубен Яис (председатель) и ещё четыре члена жюри",
+    "eligibility": "Admission notice supports visa application if required.|Уведомление о допуске позволяет подать заявление на визу при необходимости.",
+    "hold": true
+  },
+  {
+    "id": "leyla-gencer-voice-2027",
+    "org": "Istanbul Foundation for Culture and Arts (İKSV)",
+    "city": "Istanbul|Стамбул",
+    "country": "TR",
+    "region": "ME",
+    "zone": "Europe/Istanbul",
+    "roles": [
+      "singer"
+    ],
+    "kinds": [
+      "competition"
+    ],
+    "title": "11th Leyla Gencer Voice Competition|11-й конкурс вокалистов имени Лейлы Генджер",
+    "deadline": "2027-04-30",
+    "url": "https://iksv.org/en/news/11th-leyla-gencer-voice-competition-applications-now-open",
+    "pay": "€7,500 first prize|I премия 7 500 €",
+    "fee": "",
+    "requirements": "Aged 18–32, all voice types; live preliminary audition or video submission.|18–32 года, все голоса; очный предварительный отбор или видео.",
+    "description": "Preliminary auditions May–June in Milan, Istanbul, Rome and Berlin or online; final rounds in Istanbul 19–24 September.|Предварительные прослушивания в мае–июне в Милане, Стамбуле, Риме и Берлине либо онлайн; финальные туры в Стамбуле 19–24 сентября.",
+    "season": "2027",
+    "voices": [],
+    "types": [
+      "solo"
+    ],
+    "checked": "2026-12-29",
+    "brief": "18–32 · international|18–32 года · международный",
+    "prizes": "€7,500 / €4,000 / €2,500; special performance and scholarship prizes|7 500 / 4 000 / 2 500 €; специальные премии, выступления и стипендия",
+    "jury": "Paolo Gavazzeni (chair), Caner Akgün, Viviana Barrios, Barbara Frittoli, Alessandro Galoppini|Паоло Гаваццени (председатель), Джанер Акгюн, Вивиана Барриос, Барбара Фриттоли, Алессандро Галоппини",
+    "rounds": "Preselection May–June; final rounds 19–24 September|Отбор май–июнь; финальные туры 19–24 сентября"
+  }
+]
