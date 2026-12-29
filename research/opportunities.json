@@ -381,7 +381,8 @@
     "types": [],
     "checked": "2026-12-29",
     "brief": "All nationalities · 25–35|Все страны · 25–35 лет",
-    "funding": "Full tuition and housing; lunch and dinner|Обучение, жильё, обеды и ужины"
+    "funding": "Full tuition and housing; lunch and dinner|Обучение, жильё, обеды и ужины",
+    "hold": true
   },
   {
     "roles": [
@@ -471,7 +472,8 @@
     "checked": "2026-12-29",
     "brief": "21–29 · funding available|21–29 лет · расходы покрываются",
     "funding": "Tuition, flights, accommodation and meals or stipend|Обучение, перелёт, жильё и питание или стипендия",
-    "eligibility": "Visa application costs borne by participant if needed|Визовые расходы участник оплачивает сам"
+    "eligibility": "Visa application costs borne by participant if needed|Визовые расходы участник оплачивает сам",
+    "hold": true
   },
   {
     "id": "komische-oper-repetiteur-2027",
@@ -674,7 +676,8 @@
     "eligibility": "May reject if Swiss entry permit is unlikely owing to origin or nationality|Возможен отказ из-за невозможности получить разрешение на въезд в Швейцарию в связи со страной происхождения или гражданством",
     "prizes": "CHF 50,000 / 25,000 / 15,000 plus concerts|50 000 / 25 000 / 15 000 CHF и концерты",
     "jury": "Fabio Luisi (chair), Numa Bischof Ullmann, Michael Sanderling; more to be announced|Фабио Луизи (председатель), Нума Бишоф Ульманн, Михаэль Зандерлинг; состав будет дополнен",
-    "rounds": "First round, semifinal, final; 24–27 June|Первый тур, полуфинал, финал; 24–27 июня"
+    "rounds": "First round, semifinal, final; 24–27 June|Первый тур, полуфинал, финал; 24–27 июня",
+    "hold": true
   },
   {
     "roles": [
