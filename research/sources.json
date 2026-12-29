@@ -1,0 +1,618 @@
+[
+  {
+    "name": "Opera Colorado",
+    "country": "US",
+    "url": "https://www.operacolorado.org/education/artist-in-residence-program/artist-in-residence-program-auditions/",
+    "kind": "official_notice",
+    "last_checked": "2026-12-29",
+    "status": "opportunities_found",
+    "next_check": "2026-12-30",
+    "opportunity_ids": [
+      "opera-colorado-singer-2027"
+    ]
+  },
+  {
+    "name": "Lyric Arts France",
+    "country": "FR",
+    "url": "https://lyricartsfrance.org/en/young-artist-program/application-process",
+    "kind": "official_notice",
+    "last_checked": "2026-12-29",
+    "status": "opportunities_found",
+    "next_check": "2026-12-30",
+    "opportunity_ids": [
+      "lyric-arts-france-conductors-2027",
+      "lyric-arts-france-pianists-2027",
+      "lyric-arts-france-singers-2027"
+    ]
+  },
+  {
+    "name": "Estonian National Opera",
+    "country": "EE",
+    "url": "https://opera.ee/en/about-us/meist/vacant-positions/",
+    "kind": "official_notice",
+    "last_checked": "2026-12-29",
+    "status": "opportunities_found",
+    "next_check": "2026-12-30",
+    "opportunity_ids": [
+      "estonian-chorus-baritone-2027",
+      "estonian-chorus-tenor-2027"
+    ]
+  },
+  {
+    "name": "Polish National Opera",
+    "country": "PL",
+    "url": "https://teatrwielki.pl/en/the-theatre/news-view/studio-operowe-trwa-nabor/",
+    "kind": "official_notice",
+    "last_checked": "2026-12-29",
+    "status": "opportunities_found",
+    "next_check": "2026-12-30",
+    "opportunity_ids": [
+      "polish-opera-studio-pianists-2027",
+      "polish-opera-studio-singers-2027"
+    ]
+  },
+  {
+    "name": "Opéra de Dijon",
+    "country": "FR",
+    "url": "https://opera-dijon.fr/en/jobs/",
+    "kind": "official_notice",
+    "last_checked": "2026-12-29",
+    "status": "opportunities_found",
+    "next_check": "2026-12-30",
+    "opportunity_ids": [
+      "dijon-chorus-alto-1-2027",
+      "dijon-chorus-bass-baritone-2027",
+      "dijon-chorus-soprano-2-2027",
+      "dijon-chorus-tenor-2-2027"
+    ]
+  },
+  {
+    "name": "Verbier Festival",
+    "country": "CH",
+    "url": "https://verbierfestival.com/en/academy/conducting/conducting-guidelines/",
+    "kind": "official_notice",
+    "last_checked": "2026-12-29",
+    "status": "opportunities_found",
+    "next_check": "2026-12-30",
+    "opportunity_ids": [
+      "verbier-conducting-2027"
+    ]
+  },
+  {
+    "name": "Glyndebourne",
+    "country": "GB",
+    "url": "https://www.glyndebourne.com/take-part/festival-2027-carmen-auditions/",
+    "kind": "official_notice",
+    "last_checked": "2026-12-29",
+    "status": "opportunities_found",
+    "next_check": "2026-12-30",
+    "opportunity_ids": [
+      "glyndebourne-carmen-children-2027"
+    ]
+  },
+  {
+    "name": "Cascais Ópera",
+    "country": "PT",
+    "url": "https://cascaisopera.com/how-to-apply/",
+    "kind": "official_notice",
+    "last_checked": "2026-12-29",
+    "status": "opportunities_found",
+    "next_check": "2026-12-30",
+    "opportunity_ids": [
+      "cascais-opera-competition-2027"
+    ]
+  },
+  {
+    "name": "Pacific Music Festival",
+    "country": "JP",
+    "url": "https://www.pmf.or.jp/en/audition/index-conducting.html",
+    "kind": "official_notice",
+    "last_checked": "2026-12-29",
+    "status": "opportunities_found",
+    "next_check": "2026-12-30",
+    "opportunity_ids": [
+      "pmf-conducting-academy-2027"
+    ]
+  },
+  {
+    "name": "Komische Oper Berlin",
+    "country": "DE",
+    "url": "https://kob-6a25.kxcdn.com/entdecken/jobs/",
+    "kind": "official_notice",
+    "last_checked": "2026-12-29",
+    "status": "opportunities_found",
+    "next_check": "2026-12-30",
+    "opportunity_ids": [
+      "komische-oper-repetiteur-2027"
+    ]
+  },
+  {
+    "name": "Opera Lucca",
+    "country": "IT",
+    "url": "https://www.operalucca.org/apply",
+    "kind": "official_notice",
+    "last_checked": "2026-12-29",
+    "status": "opportunities_found",
+    "next_check": "2026-12-30",
+    "opportunity_ids": [
+      "opera-lucca-pianists-2027",
+      "opera-lucca-singers-2027"
+    ]
+  },
+  {
+    "name": "Accademia Teatro alla Scala",
+    "country": "IT",
+    "url": "https://www.yaptracker.com/applications/teatro-alla-scala-academy-2027",
+    "kind": "official_notice",
+    "last_checked": "2026-12-29",
+    "status": "opportunities_found",
+    "next_check": "2026-12-30",
+    "opportunity_ids": [
+      "scala-academy-singers-2027"
+    ]
+  },
+  {
+    "name": "Ada Sari International Vocal Artistry Competition",
+    "country": "PL",
+    "url": "https://adasari.pl/en/new/rules-and-regulations-of-the-22nd-ada-sari-international-vocal-artistry-competition",
+    "kind": "official_notice",
+    "last_checked": "2026-12-29",
+    "status": "opportunities_found",
+    "next_check": "2026-12-30",
+    "opportunity_ids": [
+      "ada-sari-vocal-2027"
+    ]
+  },
+  {
+    "name": "Vienna State Opera",
+    "country": "AT",
+    "url": "https://www.wiener-staatsoper.at/en/jobs/",
+    "kind": "official_notice",
+    "last_checked": "2026-12-29",
+    "status": "opportunities_found",
+    "next_check": "2026-12-30",
+    "opportunity_ids": [
+      "vienna-chorus-academy-2027"
+    ]
+  },
+  {
+    "name": "Luzerner Sinfonieorchester",
+    "country": "CH",
+    "url": "https://sinfonieorchester.ch/en/thomas-and-doris-ammann-prize-for-young-conductors/",
+    "kind": "official_notice",
+    "last_checked": "2026-12-29",
+    "status": "opportunities_found",
+    "next_check": "2026-12-30",
+    "opportunity_ids": [
+      "lucerne-ammann-conductors-2027"
+    ]
+  },
+  {
+    "name": "International Tchaikovsky Competition",
+    "country": "RU",
+    "url": "https://tchaikovskycompetition.com/en/about/conditions/",
+    "kind": "official_notice",
+    "last_checked": "2026-12-29",
+    "status": "opportunities_found",
+    "next_check": "2026-12-30",
+    "opportunity_ids": [
+      "tchaikovsky-voice-2027"
+    ]
+  },
+  {
+    "name": "Gaetano Zinetti Music Award",
+    "country": "IT",
+    "url": "https://concorsogaetanozinetti.it/en/cocorso-cantanti-lirici-ing/",
+    "kind": "official_notice",
+    "last_checked": "2026-12-29",
+    "status": "opportunities_found",
+    "next_check": "2026-12-30",
+    "opportunity_ids": [
+      "zinetti-opera-singing-2027"
+    ]
+  },
+  {
+    "name": "Fondazione Arturo Toscanini",
+    "country": "IT",
+    "url": "https://toscaninicompetition.it/wp-content/uploads/2026/12/REGOLAMENTO_TC_2027_ITA.pdf",
+    "kind": "official_notice",
+    "last_checked": "2026-12-29",
+    "status": "opportunities_found",
+    "next_check": "2026-12-30",
+    "opportunity_ids": [
+      "toscanini-conducting-2027"
+    ]
+  },
+  {
+    "name": "Istanbul Foundation for Culture and Arts (İKSV)",
+    "country": "TR",
+    "url": "https://iksv.org/en/news/11th-leyla-gencer-voice-competition-applications-now-open",
+    "kind": "official_notice",
+    "last_checked": "2026-12-29",
+    "status": "opportunities_found",
+    "next_check": "2026-12-30",
+    "opportunity_ids": [
+      "leyla-gencer-voice-2027"
+    ]
+  },
+  {
+    "name": "YAP Tracker",
+    "country": null,
+    "url": "https://www.yaptracker.com/",
+    "kind": "aggregator",
+    "status": "public_partial",
+    "last_checked": "2026-12-29",
+    "notes": "Public recent posts and public organiser application pages reviewed. Some listings require sign-in.",
+    "next_check": "2026-12-30"
+  },
+  {
+    "name": "Audition Oracle",
+    "country": null,
+    "url": "https://auditionoracle.com/auditions/",
+    "kind": "aggregator",
+    "status": "account_required",
+    "last_checked": "2026-12-29",
+    "notes": "Public list inspected in browser; 632 results shown, most details require an account.",
+    "next_check": "2026-12-30"
+  },
+  {
+    "name": "Musical Chairs",
+    "country": null,
+    "url": "https://www.musicalchairs.info/",
+    "kind": "aggregator",
+    "status": "access_denied",
+    "last_checked": "2026-12-29",
+    "notes": "Bot-protection access denied. No attempt to circumvent.",
+    "next_check": "2026-12-30"
+  },
+  {
+    "name": "Opera Europa",
+    "country": null,
+    "url": "https://opera-europa.org/members",
+    "kind": "directory",
+    "status": "directory_reviewed",
+    "last_checked": "2026-12-29",
+    "notes": "Member roster is a discovery queue, not individual theatre coverage.",
+    "next_check": "2026-12-30"
+  },
+  {
+    "name": "Opera Europa Next Generation",
+    "country": null,
+    "url": "https://opera-europa.org/next-generation",
+    "kind": "aggregator",
+    "status": "public_partial",
+    "last_checked": "2026-12-29",
+    "notes": "Public search results reviewed for competitions and auditions; verify with organiser.",
+    "next_check": "2026-12-30"
+  },
+  {
+    "name": "OPERA America",
+    "country": null,
+    "url": "https://www.operaamerica.org/membership-directory/",
+    "kind": "directory",
+    "status": "search_result_only",
+    "last_checked": "2026-12-29",
+    "notes": "Directory identified, direct open failed; expand by individual member official sites.",
+    "next_check": "2026-12-30"
+  },
+  {
+    "name": "Ópera Latinoamérica",
+    "country": null,
+    "url": "https://www.operala.org/quienes-somos/",
+    "kind": "directory",
+    "status": "directory_reviewed",
+    "last_checked": "2026-12-29",
+    "notes": "Latin American and Iberian member names extracted; each institution remains to be checked.",
+    "next_check": "2026-12-30"
+  },
+  {
+    "name": "European Concert Hall Organisation",
+    "country": null,
+    "url": "https://www.concerthallorganisation.eu/organisation",
+    "kind": "directory",
+    "status": "directory_reviewed",
+    "last_checked": "2026-12-29",
+    "notes": "23 venues identified for individual review.",
+    "next_check": "2026-12-30"
+  },
+  {
+    "name": "European Festivals Association",
+    "country": null,
+    "url": "https://www.european-festivals.eu/members",
+    "kind": "directory",
+    "status": "directory_reviewed",
+    "last_checked": "2026-12-29",
+    "notes": "Directory spans multiple arts disciplines; filter for relevant classical music.",
+    "next_check": "2026-12-30"
+  },
+  {
+    "name": "World Federation of International Music Competitions",
+    "country": null,
+    "url": "https://www.wfimc.org/wfimc/federation",
+    "kind": "directory",
+    "status": "directory_reviewed",
+    "last_checked": "2026-12-29",
+    "notes": "Competition federation; expand voice and conducting, collaborative piano and chamber music.",
+    "next_check": "2026-12-30"
+  },
+  {
+    "name": "Musical America International Directory",
+    "country": null,
+    "url": "https://www.musicalamerica.com/pages/?pagename=directory",
+    "kind": "directory",
+    "status": "search_result_only",
+    "last_checked": "2026-12-29",
+    "notes": "Directory identified; respect access terms.",
+    "next_check": "2026-12-30"
+  },
+  {
+    "name": "Operabook",
+    "country": null,
+    "url": "https://operabook.org/gestion.php?page=about",
+    "kind": "directory",
+    "status": "search_result_only",
+    "last_checked": "2026-12-29",
+    "notes": "International opera companies, festivals, competitions and halls; use as discovery only.",
+    "next_check": "2026-12-30"
+  },
+  {
+    "name": "Canadian Opera Company",
+    "country": "CA",
+    "url": "https://www.caea.com/edrive/1072?from=%2Fedrive",
+    "kind": "candidate",
+    "status": "needs_organiser_confirmation",
+    "last_checked": "2026-12-29",
+    "notes": "Chorus call reported by professional association, deadline 2026-12-31. Official employer page pending.",
+    "next_check": "2026-12-30"
+  },
+  {
+    "name": "Minnesota Opera",
+    "country": "US",
+    "url": "https://mnopera.org/about/jobs/",
+    "kind": "official_notice",
+    "status": "deadline_unconfirmed",
+    "last_checked": "2026-12-29",
+    "notes": "Chorus auditions 5–7 February 2027; application deadline not stated on inspected page. Check registration form.",
+    "next_check": "2026-12-30"
+  },
+  {
+    "name": "Maryland Opera",
+    "country": "US",
+    "url": "https://www.marylandopera.org/auditions",
+    "kind": "official_notice",
+    "status": "waitlist_only",
+    "last_checked": "2026-12-29",
+    "notes": "All slots assigned; waitlist only through 2027-01-08, Maryland local artists.",
+    "next_check": "2026-12-30"
+  },
+  {
+    "name": "Pacific Opera Studio",
+    "country": "AU",
+    "url": "https://www.pacificopera.com.au/auditions",
+    "kind": "official_notice",
+    "status": "expired_at_check",
+    "last_checked": "2026-12-29",
+    "notes": "2027 YAP applications closed 13 November 2026 according to inspected notice.",
+    "next_check": "2027-01-05"
+  },
+  {
+    "name": "Opera for Peace / Cape Town Opera / Cape Town Philharmonic",
+    "country": "ZA",
+    "url": "https://www.operaforpeace.org/news/opera-for-peace-academy-cape-town-2027/",
+    "kind": "official_notice",
+    "status": "expired_at_check",
+    "last_checked": "2026-12-29",
+    "notes": "Deadline 2026-11-25; restricted to South Africa residents. No extension in notice.",
+    "next_check": "2027-01-05"
+  },
+  {
+    "name": "Jeunesses Musicales Canada",
+    "country": "CA",
+    "url": "https://www.jmcanada.ca/en/artists/auditions/opera/",
+    "kind": "official_notice",
+    "status": "expired_at_check",
+    "last_checked": "2026-12-29",
+    "notes": "2027/28 opera production deadline 2026-10-16 per indexed notice.",
+    "next_check": "2027-01-05"
+  },
+  {
+    "name": "InterArte",
+    "country": "UY",
+    "url": "https://www.interarte.com.uy/concurso-juan-carlos-gebelin",
+    "kind": "official_notice",
+    "status": "expired_at_check",
+    "last_checked": "2026-12-29",
+    "notes": "2027 vocal competition deadline 2026-12-08; Latin America born/resident restriction.",
+    "next_check": "2027-01-05"
+  },
+  {
+    "name": "Programa Ópera Italia",
+    "country": null,
+    "url": "https://programaoperaitalia.com/convocatorias",
+    "kind": "official_notice",
+    "status": "opens_later",
+    "last_checked": "2026-12-29",
+    "notes": "Applications announced to open 2027-01-15; no closing deadline confirmed.",
+    "next_check": "2027-01-15"
+  },
+  {
+    "name": "Paris Opera Competition",
+    "country": "FR",
+    "url": "https://parisoperacompetition.com/en/rules2027/",
+    "kind": "official_notice",
+    "status": "opens_later",
+    "last_checked": "2026-12-29",
+    "notes": "Opens 2027-01-04, closes 2027-02-01; do not import until confirmed open.",
+    "next_check": "2027-01-04"
+  },
+  {
+    "name": "TIVAA",
+    "country": "JP",
+    "url": "https://www.tivaa.org/en/workshop",
+    "kind": "official_notice",
+    "status": "opens_later",
+    "last_checked": "2026-12-29",
+    "notes": "Singers, collaborative pianists, assistant stage directors. Applications 2027-01-01 to 2027-03-31 23:59 JST; recheck on opening.",
+    "next_check": "2027-01-01"
+  },
+  {
+    "name": "National Opera Company of Korea",
+    "country": "KR",
+    "url": "https://view.asiae.co.kr/en/article/life-general/2026122810574552974",
+    "kind": "candidate",
+    "status": "needs_organiser_confirmation",
+    "last_checked": "2026-12-29",
+    "notes": "News report: applications 4–14 January 2027; find official Korean-language call.",
+    "next_check": "2026-12-30"
+  },
+  {
+    "name": "Opera Columbus",
+    "country": "US",
+    "url": "https://www.yaptracker.com/applications/opera-columbus-2027",
+    "kind": "organiser_application",
+    "status": "needs_organiser_confirmation",
+    "last_checked": "2026-12-29",
+    "notes": "2027 competition application 2027-01-08. General official website has outdated 2026 details; check full current guidelines.",
+    "next_check": "2026-12-30"
+  },
+  {
+    "name": "Teatro Lirico Sperimentale di Spoleto",
+    "country": "IT",
+    "url": "https://tls-belli.it/concorso-di-canto/",
+    "kind": "official_notice",
+    "status": "needs_full_rules",
+    "last_checked": "2026-12-29",
+    "notes": "Competition and open auditions deadlines reported 2027-02-01. Eligibility rules differ; verify full regulations separately.",
+    "next_check": "2026-12-30"
+  },
+  {
+    "name": "Russian State Institute of Performing Arts",
+    "country": "RU",
+    "url": "https://www.rgisi.ru/novosti/07-12-2026",
+    "kind": "official_notice",
+    "status": "needs_full_rules",
+    "last_checked": "2026-12-29",
+    "notes": "Singing Mask festival deadline 2027-02-20; check competition categories, entry rules and fees.",
+    "next_check": "2026-12-30"
+  },
+  {
+    "name": "Bayreuth Festival",
+    "country": "DE",
+    "url": "https://www.bayreuther-festspiele.de/en/festspiele/news/2026/bayreuth-festival-chorus-2027-auditions-in-the-usa/",
+    "kind": "official_notice",
+    "status": "expired_at_check",
+    "last_checked": "2026-12-29",
+    "notes": "USA chorus audition deadline 2026-11-28; check other cities separately.",
+    "next_check": "2027-01-05"
+  },
+  {
+    "name": "Dutch National Opera",
+    "country": "NL",
+    "url": "https://www.operaballet.nl/en/repetitor-auditions-season-2027-2028",
+    "kind": "official_notice",
+    "status": "expired_at_check",
+    "last_checked": "2026-12-29",
+    "notes": "Répétiteur application deadline 2026-11-06, audition in 2027. No extension shown.",
+    "next_check": "2027-01-05"
+  },
+  {
+    "name": "Opera Holland Park",
+    "country": "GB",
+    "url": "https://operahollandpark.com/opportunities/",
+    "kind": "official_index",
+    "status": "needs_role_review",
+    "last_checked": "2026-12-29",
+    "notes": "Freelance Inspire Assistant closes 4 January; inspect role and eligibility separately; singers/repetiteurs links identified.",
+    "next_check": "2026-12-30"
+  },
+  {
+    "name": "Opera Frankfurt",
+    "country": "DE",
+    "url": "https://oper-frankfurt.de/en/the-chorus/",
+    "kind": "official_notice",
+    "status": "deadline_unconfirmed",
+    "last_checked": "2026-12-29",
+    "notes": "Extra chorus accepts expressions of interest; local proximity; no application deadline confirmed.",
+    "next_check": "2026-12-30"
+  },
+  {
+    "name": "Festival Amazonas / Maria Callas competition",
+    "country": "BR",
+    "url": "https://www.operala.org/abiertas-inscripciones-25-concurso-maria-callas/",
+    "kind": "candidate",
+    "status": "expired_at_check",
+    "last_checked": "2026-12-29",
+    "notes": "Announced deadline 2026-11-15; seek primary official source for any extension.",
+    "next_check": "2027-01-05"
+  },
+  {
+    "name": "Polish National Opera regulations",
+    "country": "PL",
+    "url": "https://teatrwielki.pl/fileadmin/media/files/regulaminy/Opera_Studio_Rules_EN.pdf",
+    "kind": "official_rules",
+    "status": "opportunities_found",
+    "last_checked": "2026-12-29",
+    "notes": "Official PDF specifies exact birth-date criterion, 23:59 Warsaw and sanctions restriction; pianist audition dates conflict with notice.",
+    "next_check": "2026-12-30"
+  },
+  {
+    "name": "Cascais Ópera regulations",
+    "country": "PT",
+    "url": "https://cascaisopera.com/wp-content/uploads/2026/12/Cascais-Opera-Regulation-2027-EN.pdf",
+    "kind": "official_rules",
+    "status": "opportunities_found",
+    "last_checked": "2026-12-29",
+    "notes": "Exact deadline 23:59 GMT; fees, jury and prizes reviewed.",
+    "next_check": "2026-12-30"
+  },
+  {
+    "name": "WFIMC Toscanini listing",
+    "country": "IT",
+    "url": "https://www.wfimc.org/member-competition/parma-arturo-toscanini-international-conducting-competition",
+    "kind": "aggregator",
+    "status": "deadline_conflict",
+    "last_checked": "2026-12-29",
+    "notes": "31 January listed here vs 31 March 2027 in the organiser regulation. Hold before publication.",
+    "next_check": "2026-12-30"
+  },
+  {
+    "name": "Accademia Teatro alla Scala admission call",
+    "country": "IT",
+    "url": "https://www.accademialascala.it/systemFiles/htmleditor/upload_dir/brochure-2027-28/academy-of-lyric-opera.pdf",
+    "kind": "official_rules",
+    "status": "access_failed",
+    "last_checked": "2026-12-29",
+    "notes": "Official application form public; detailed PDF failed to open. Hold until verified.",
+    "next_check": "2026-12-30"
+  },
+  {
+    "name": "Opera Lucca programme",
+    "country": "IT",
+    "url": "https://www.operalucca.org/",
+    "kind": "official_index",
+    "status": "opportunities_found",
+    "last_checked": "2026-12-29",
+    "notes": "Programme dates and tuition from US$4,400.",
+    "next_check": "2026-12-30"
+  },
+  {
+    "name": "Lyric Arts France programme",
+    "country": "FR",
+    "url": "https://lyricartsfrance.org/en/young-artist-program",
+    "kind": "official_index",
+    "status": "opportunities_found",
+    "last_checked": "2026-12-29",
+    "notes": "Location, tuition and scholarship verified; late applications may be accepted only if confirmed.",
+    "next_check": "2026-12-30"
+  },
+  {
+    "name": "Gaetano Zinetti regulations",
+    "country": "IT",
+    "url": "https://concorsogaetanozinetti.it/wp-content/uploads/2026/11/Rules-Opera-Singing-Competition-2027.pdf",
+    "kind": "official_rules",
+    "status": "opportunities_found",
+    "last_checked": "2026-12-29",
+    "notes": "Eligibility, fee and prizes confirmed.",
+    "next_check": "2026-12-30"
+  }
+]
