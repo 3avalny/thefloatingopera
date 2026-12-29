@@ -1,0 +1,182 @@
+[
+  {
+    "id": "opera-colorado-singer-2027",
+    "age_rule": {
+      "unrestricted": true
+    }
+  },
+  {
+    "id": "lyric-arts-france-conductors-2027",
+    "age_rule": {
+      "not_stated": true
+    }
+  },
+  {
+    "id": "lyric-arts-france-pianists-2027",
+    "age_rule": {
+      "not_stated": true
+    }
+  },
+  {
+    "id": "lyric-arts-france-singers-2027",
+    "age_rule": {
+      "unrestricted": true
+    }
+  },
+  {
+    "id": "estonian-chorus-baritone-2027",
+    "age_rule": {
+      "not_stated": true
+    }
+  },
+  {
+    "id": "estonian-chorus-tenor-2027",
+    "age_rule": {
+      "not_stated": true
+    }
+  },
+  {
+    "id": "polish-opera-studio-pianists-2027",
+    "age_rule": {
+      "birth_date_min": "1998-09-01",
+      "note": "Exact date stated in PDF; use date instead of conflicting age wording."
+    }
+  },
+  {
+    "id": "polish-opera-studio-singers-2027",
+    "age_rule": {
+      "birth_date_min": "1998-09-01",
+      "note": "Exact date stated in PDF; use date instead of conflicting age wording."
+    }
+  },
+  {
+    "id": "dijon-chorus-alto-1-2027",
+    "age_rule": {
+      "not_stated": true
+    }
+  },
+  {
+    "id": "dijon-chorus-bass-baritone-2027",
+    "age_rule": {
+      "not_stated": true
+    }
+  },
+  {
+    "id": "dijon-chorus-soprano-2-2027",
+    "age_rule": {
+      "not_stated": true
+    }
+  },
+  {
+    "id": "dijon-chorus-tenor-2-2027",
+    "age_rule": {
+      "not_stated": true
+    }
+  },
+  {
+    "id": "verbier-conducting-2027",
+    "age_rule": {
+      "min_age": 25,
+      "max_age": 35,
+      "reference_date": "2027-07-01"
+    }
+  },
+  {
+    "id": "glyndebourne-carmen-children-2027",
+    "age_rule": {
+      "min_age": 9,
+      "max_age": 13,
+      "reference_date": "2027-01-30"
+    }
+  },
+  {
+    "id": "cascais-opera-competition-2027",
+    "age_rule": {
+      "birth_date_min": "1994-06-14",
+      "birth_date_max": "2009-06-04"
+    }
+  },
+  {
+    "id": "pmf-conducting-academy-2027",
+    "age_rule": {
+      "min_age": 21,
+      "max_age": 29,
+      "reference_date": "2027-07-01"
+    }
+  },
+  {
+    "id": "komische-oper-repetiteur-2027",
+    "age_rule": {
+      "not_stated": true
+    }
+  },
+  {
+    "id": "opera-lucca-pianists-2027",
+    "age_rule": {
+      "not_stated": true
+    }
+  },
+  {
+    "id": "opera-lucca-singers-2027",
+    "age_rule": {
+      "not_stated": true
+    }
+  },
+  {
+    "id": "scala-academy-singers-2027",
+    "age_rule": {
+      "min_age": 18,
+      "max_age": 30,
+      "reference_date": null,
+      "note": "Confirm date reference in official call."
+    }
+  },
+  {
+    "id": "ada-sari-vocal-2027",
+    "age_rule": {
+      "birth_date_min": "1997-01-02"
+    }
+  },
+  {
+    "id": "vienna-chorus-academy-2027",
+    "age_rule": {
+      "not_stated": true
+    }
+  },
+  {
+    "id": "lucerne-ammann-conductors-2027",
+    "age_rule": {
+      "birth_date_min": "1990-03-01"
+    }
+  },
+  {
+    "id": "tchaikovsky-voice-2027",
+    "age_rule": {
+      "min_age": 19,
+      "max_age": 32,
+      "reference_date": "2027-06-24"
+    }
+  },
+  {
+    "id": "zinetti-opera-singing-2027",
+    "age_rule": {
+      "birth_date_min": "1987-01-01",
+      "birth_date_max": "2009-12-31"
+    }
+  },
+  {
+    "id": "toscanini-conducting-2027",
+    "age_rule": {
+      "birth_date_min": "1992-06-11"
+    }
+  },
+  {
+    "id": "leyla-gencer-voice-2027",
+    "age_rule": {
+      "min_age": 18,
+      "max_age": 32,
+      "reference_date": null,
+      "note": "Reference date must be checked in full regulations before hard filtering."
+    }
+  }
+]
