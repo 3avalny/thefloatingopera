@@ -1,4 +1,14 @@
-import { labels, esc as e, tr, country, matches, due, mail } from "./core.js";
+import {
+  labels,
+  esc as e,
+  tr,
+  country,
+  matches,
+  available,
+  reconcile,
+  due,
+  mail,
+} from "./core.js";
 export const $ = (x) => document.querySelector(x);
 const main = $("main"),
   dialog = $("dialog"),
@@ -74,12 +84,143 @@ function sync() {
   header();
 }
 const name = (k, x) => (k === "country" ? country(x, l) : t(labels[k][x]));
-function summary() {
+function summary(selection = f) {
   return (
-    Object.entries(f)
+    Object.entries(selection)
       .flatMap(([k, v]) => v.map((x) => name(k, x)))
       .join(" · ") || t("All opportunities|Все объявления")
   );
+}
+// ISO 3166-1 codes for alerts only. The catalogue is still limited to live listings.
+const countries =
+  "AD AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS BT BV BW BY BZ CA CC CD CF CG CH CI CK CL CM CN CO CR CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET FI FJ FK FM FO FR GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GS GT GU GW GY HK HM HN HR HT HU ID IE IL IM IN IO IQ IR IS IT JE JM JO JP KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MF MG MH MK ML MM MN MO MP MQ MR MS MT MU MV MW MX MY MZ NA NC NE NF NG NI NL NO NP NR NU NZ OM PA PE PF PG PH PK PL PM PN PR PS PT PW PY QA RE RO RS RU RW SA SB SC SD SE SG SH SI SJ SK SL SM SN SO SR SS ST SV SX SY SZ TC TD TF TG TH TJ TK TL TM TN TO TR TT TV TW TZ UA UG UM US UY UZ VA VC VE VG VI VN VU WF WS YE YT ZA ZM ZW".split(
+    " ",
+  );
+const regions = new Intl.DisplayNames(l, { type: "region" });
+const sortedCountries = () =>
+  [...new Set([...countries, ...Object.keys(labels.country)])].sort((a, b) =>
+    regions.of(a).localeCompare(regions.of(b), l),
+  );
+let missingSearch;
+function alertLink(i) {
+  if (manage) return "";
+  return `<button class="alert-link" data-alert="new">${icon("mail")}${i === 0 ? t("Missing a role or voice? Get alerts|Нет профессии или голоса? Подписаться") : i === 2 ? t("Can't find your country?|Нет нужной страны?") : t("Missing an opportunity? Get alerts|Нет нужной вакансии? Подписаться")}</button>`;
+}
+function showAlert(requested) {
+  const initial =
+    requested.country?.[0] || (requested.region?.includes("UK") ? "GB" : "");
+  const kinds = requested.kinds?.length ? requested.kinds : ["job"];
+  const list = (k, selected) =>
+    Object.keys(labels[k])
+      .map(
+        (x) =>
+          `<label><input type="checkbox" name="${k}" value="${x}" ${selected?.includes(x) ? "checked" : ""}>${name(k, x)}</label>`,
+      )
+      .join("");
+  popup(`<form id="alert-form"><h2>${t("New listings by country|Новые объявления по стране")}</h2>
+ <label>${t("Country|Страна")}<select required name="country"><option value="">${t("Choose a country|Выберите страну")}</option>${sortedCountries()
+   .map(
+     (x) =>
+       `<option value="${x}" ${initial === x ? "selected" : ""}>${regions.of(x)}</option>`,
+   )
+   .join("")}</select></label>
+ <p id="alert-summary"></p>
+ <details><summary>${t("Change interests|Изменить интересы")}</summary>
+ <fieldset><legend>${t(questions[1])}</legend>${list("kinds", kinds)}</fieldset>
+ <fieldset><legend>${t(questions[0])}</legend>${list("roles", requested.roles)}</fieldset>
+ <div id="for-singers"><fieldset><legend>${t("Singer type|Специализация")}</legend>${list("types", requested.types)}</fieldset>
+ <fieldset><legend>${t("Voice|Голос")}</legend>${list("voices", requested.voices)}</fieldset></div></details>
+ <div role="status" id="alert-state"></div>
+ <label>Email<input name="email" type="email" autocomplete="email" placeholder="name@example.test" required></label>
+ <button class="gold">${t("Notify me as soon as a match appears|Уведомить сразу при появлении")}</button>
+ <p class="preview-note">${t("Private preview · Use a test address. No email will be sent.|Закрытый просмотр · Введите тестовый адрес. Реальные письма не отправляются.")}</p></form>`);
+  const form = $("#alert-form");
+  let interests;
+  function refresh() {
+    const fd = new FormData(form);
+    interests = {};
+    const singer = fd.getAll("roles").includes("singer");
+    $("#for-singers").hidden = !singer;
+    for (const k of [
+      "roles",
+      ...(singer ? ["types", "voices"] : []),
+      "kinds",
+    ]) {
+      const selected = fd.getAll(k);
+      if (selected.length) interests[k] = selected;
+    }
+    $("#alert-summary").textContent = summary(interests);
+    const code = fd.get("country"),
+      state = $("#alert-state");
+    if (!code) {
+      state.textContent = t(
+        "Choose a country to check current openings.|Выберите страну, чтобы проверить, есть ли сейчас подходящие объявления.",
+      );
+      return;
+    }
+    interests.country = [code];
+    const count = data.rows.filter((r) => matches(r, interests)).length;
+    if (count) {
+      state.innerHTML = `<button type="button" class="view-matches">${t("View current matches|Посмотреть подходящие объявления")} (${count}) →</button>`;
+      $(".view-matches").onclick = () => {
+        dialog.close();
+        if (page === "listing") {
+          const query = new URLSearchParams(interests);
+          location.assign(base + "/all?" + query);
+          return;
+        }
+        only = false;
+        $("#saved").setAttribute("aria-pressed", "false");
+        f = interests;
+        update();
+        $(".bar").scrollIntoView();
+      };
+    } else {
+      state.textContent = t(
+        "No matching listings in this country yet. Subscribe and we’ll email you as soon as one appears.|В этой стране пока нет подходящих объявлений. Подпишитесь, и мы напишем вам, как только появится первое.",
+      );
+    }
+  }
+  form.onchange = (ev) => {
+    if (ev.target.name !== "email") refresh();
+  };
+  refresh();
+  form.onsubmit = async (ev) => {
+    ev.preventDefault();
+    refresh();
+    await subscribe(form.elements.email.value, {
+      freq: 0,
+      lang: l,
+      filters: interests,
+    });
+  };
+}
+const scope = () =>
+  only ? data.rows.filter((r) => saved.has(r.id)) : data.rows;
+function options(key) {
+  // Saved email preferences may include interests without a current vacancy.
+  if (manage)
+    return key === "country" ? sortedCountries() : Object.keys(labels[key]);
+  const rows = scope();
+  return Object.keys(labels[key]).filter((value) =>
+    available(rows, f, key, value),
+  );
+}
+function field(key) {
+  const names = {
+    types: "Singer type|Специализация",
+    voices: "Voice|Голос",
+    region: "Regions|Регионы",
+    country: "Countries|Страны",
+  };
+  const values = options(key);
+  if (!values.length) return "";
+  return `<fieldset><legend>${t(names[key] || "")}</legend>${values
+    .map(
+      (x) =>
+        `<label><input type="checkbox" name="${key}" value="${x}" ${f[key]?.includes(x) ? "checked" : ""}>${name(key, x)}</label>`,
+    )
+    .join("")}</fieldset>`;
 }
 function filters() {
   $(".filters").innerHTML = groups
@@ -93,20 +234,10 @@ function filters() {
                     !["types", "voices"].includes(k) ||
                     f.roles?.includes("singer"),
                 )
-                .map(
-                  (k) =>
-                    `<fieldset><legend>${t({ types: "Singer type|Специализация", voices: "Voice|Голос", region: "Regions|Регионы", country: "Countries|Страны" }[k] || "")}</legend>${Object.keys(
-                      labels[k],
-                    )
-                      .map(
-                        (x) =>
-                          `<label><input type="checkbox" name="${k}" value="${x}" ${f[k]?.includes(x) ? "checked" : ""}>${name(k, x)}</label>`,
-                      )
-                      .join("")}</fieldset>`,
-                )
+                .map(field)
                 .join(
                   "",
-                )}<button class="gold" data-open="-1">${t("Done|Готово")}</button></div>`
+                )}${alertLink(i)}<button class="gold" data-open="-1">${t("Done|Готово")}</button></div>`
             : ""
         }</div>`,
     )
@@ -182,9 +313,7 @@ const freqControl = () =>
   `<label>${t("How often?|Как часто?")}<select name="freq">${["As soon as published|Сразу после публикации", "Every 3 days|Раз в три дня", "Weekly|Раз в неделю"].map((x, i) => `<option value="${[0, 3, 7][i]}" ${[0, 3, 7][i] === freq ? "selected" : ""}>${t(x)}</option>`).join("")}</select></label>`;
 function results() {
   chips();
-  let list = data.rows.filter(
-    (r) => matches(r, f) && (!only || saved.has(r.id)),
-  );
+  const list = scope().filter((r) => matches(r, f));
   if (manage) {
     $("#summary").textContent = summary();
     return;
@@ -204,7 +333,7 @@ function results() {
             : ""),
       )
       .join("") ||
-    `<p>${t("No matches. Try a different filter.|Совпадений нет. Попробуйте изменить фильтры.")}</p>`;
+    `<p>${t("There are no open listings today.|Сейчас в каталоге нет открытых объявлений.")}</p>`;
   $("#more").innerHTML =
     all || only || !list.length
       ? ""
@@ -213,12 +342,11 @@ function results() {
 }
 function catalog() {
   const prefs = manage;
-  main.innerHTML = `<div class="hero"><h1>${prefs ? t("Manage your preferences|Настройки рассылки") : ru ? "Работа, конкурсы, стажировки,<br> прослушивания в опере" : "Opera Jobs, Competitions,<br> Young Artist Programmes <em>&amp;</em> Auditions"}</h1></div><section class="filters"></section><div class="chips"></div>
+  main.innerHTML = `<div class="hero"><h1>${prefs ? t("Manage your preferences|Настройки рассылки") : ru ? "Работа, конкурсы, стажировки,<br> прослушивания в опере" : "Opera Jobs, Competitions,<br> Young Artist Programmes <em>&amp;</em> Auditions"}</h1></div><section class="filters"></section><div class="chips"></div><div id="adjusted" role="status"></div>
 ${prefs ? "" : `<div class="bar"><h2>${page === "all" ? t("All listings|Все объявления") : t("Latest opportunities|Новые объявления")}</h2><span aria-live="polite" id="count"></span><button id="saved" aria-label="${t("Saved|Избранное")}" aria-pressed="false">${icon("save")}<span>${t("Saved|Избранное")}</span></button><label class="sort">${icon("sort")}<select aria-label="${t("Sort|Сортировка")}" id="sort"><option value="latest">${t("Newest first|Сначала новые")}</option><option value="deadline">${t("Deadline|По сроку")}</option></select>${icon("down")}</label></div><section id="results"></section><div id="more"></div>`}
 <form id="sub"><h2>${prefs ? t("Your interests|Ваши интересы") : t("Get new opportunities by email|Получайте подборки на почту")}</h2><p id="summary"></p>
 <div class="row">${prefs ? `<label>${t("Language|Язык")}<select name="lang"><option value="en">English</option><option value="ru" ${ru ? "selected" : ""}>Русский</option></select></label>` : `<label>Email<input type="email" autocomplete="email" required placeholder="name@example.com" name="email"></label>`}${freqControl()}<button class="gold">${prefs ? t("Save preferences|Сохранить") : t("Subscribe|Подписаться")}</button></div><p>${t("Private preview · Test addresses only. No email will be sent.|Закрытый просмотр · Только тестовые адреса. Письма не отправляются.")}</p></form>`;
-  filters();
-  results();
+  update();
   $("#sub").onsubmit = async (ev) => {
     ev.preventDefault();
     const { lang, email, freq } = Object.fromEntries(new FormData(ev.target)),
@@ -232,13 +360,19 @@ ${prefs ? "" : `<div class="bar"><h2>${page === "all" ? t("All listings|Все �
       notice(t("Saved|Сохранено"));
       return;
     }
-    const { link } = await api("subscribe", { p, email });
-    popup(
-      link
-        ? `<h2>${t("Test email|Тестовое письмо")}</h2><p>${e(summary())}</p><a class="gold" href="${base}/confirm#${link}">${t("Confirm email|Подтвердить адрес")}</a>`
-        : t("Already confirmed|Адрес уже подтверждён"),
-    );
+    await subscribe(email, p);
   };
+}
+async function subscribe(email, p) {
+  const { link } = await api("subscribe", { p, email });
+  if (dialog.open) dialog.close();
+  popup(
+    link
+      ? `<h2>${t("Test email|Тестовое письмо")}</h2><p>${e(summary(p.filters))}</p><a class="gold" href="${base}/confirm#${link}">${t("Confirm email|Подтвердить адрес")}</a>`
+      : t(
+          "This address is already subscribed. Use the preferences link in your email to change your interests.|Этот адрес уже подписан. Изменить интересы можно по ссылке «Настроить рассылку» из письма.",
+        ),
+  );
 }
 export function popup(body) {
   dialog.innerHTML = `<button class="close" aria-label="${t("Close|Закрыть")}">${icon("close")}</button>${body}<output></output>`;
@@ -250,13 +384,27 @@ const back = () =>
 function detail() {
   const r = data.rows.find((r) => r.id === id);
   main.innerHTML = `<section class="narrow">${back()}${r ? card(r, true) : t("Listing closed or unavailable|Объявление закрыто или недоступно")}</section>`;
-  if (!r) return;
+  if (!r) {
+    $(".narrow").insertAdjacentHTML(
+      "beforeend",
+      `<p><button class="gold" data-alert="new">${t("Get alerts for new listings|Узнать о новых объявлениях")}</button></p>`,
+    );
+    return;
+  }
   $("#share").onclick = async () => {
     const url = location.origin + location.pathname;
-    if (navigator.share) await navigator.share({ url });
-    else {
-      await navigator.clipboard.writeText(url);
-      notice(t("Link copied|Ссылка скопирована"));
+    try {
+      if (navigator.share) await navigator.share({ url });
+      else {
+        await navigator.clipboard.writeText(url);
+        notice(t("Link copied|Ссылка скопирована"));
+      }
+    } catch (err) {
+      if (err.name === "AbortError") return;
+      popup(
+        `<label>${t("Copy this link|Скопируйте ссылку")}<input readonly id="share-url" value="${e(url)}"></label>`,
+      );
+      $("#share-url").select();
     }
   };
   $("#report").onclick = () => {
@@ -272,6 +420,41 @@ function detail() {
   };
 }
 function update() {
+  if (!manage) {
+    const next = reconcile(scope(), f);
+    const removed = Object.entries(f).flatMap(([k, v]) =>
+      v.filter((x) => !next[k]?.includes(x)).map((x) => name(k, x)),
+    );
+    $("#adjusted").textContent = removed.length
+      ? t(
+          "Filters removed because there are no matching listings — |Нет подходящих объявлений, сняты фильтры — ",
+        ) + removed.join(", ")
+      : "";
+    missingSearch = undefined;
+    if (removed.length && !only) {
+      const absent = f.country?.filter((code) => !next.country?.includes(code));
+      missingSearch = { ...f, country: absent?.length ? absent : f.country };
+      if (
+        absent?.length ||
+        (f.region?.includes("UK") && !next.region?.includes("UK"))
+      ) {
+        const place = absent?.length
+          ? absent.map((x) => name("country", x)).join(", ")
+          : name("country", "GB");
+        $("#adjusted").textContent =
+          place +
+          " — " +
+          t(
+            "no matches yet. Showing results for other locations.|пока нет совпадений. Показываем варианты в других странах.",
+          );
+      }
+      $("#adjusted").insertAdjacentHTML(
+        "beforeend",
+        ` <button data-alert="missing">${t("Notify me when a match appears|Сообщить, когда появится")}</button>`,
+      );
+    }
+    f = next;
+  }
   sync();
   filters();
   results();
@@ -290,17 +473,41 @@ document.addEventListener("click", (ev) => {
   if (b?.hasAttribute("data-open")) return toggle(+b.dataset.open);
   if (open >= 0 && !ev.target.closest(".filters")) toggle(-1);
   if (!b) return;
+  if (b.dataset.alert) {
+    if (open >= 0) toggle(-1);
+    showAlert(b.dataset.alert === "missing" ? missingSearch : f);
+    return;
+  }
   if (b.dataset.save) {
     const k = b.dataset.save;
     saved.has(k) ? saved.delete(k) : saved.add(k);
     localStorage.saved = JSON.stringify([...saved]);
     b.setAttribute("aria-pressed", saved.has(k));
-    if (only) results();
+    if (only) {
+      if (!scope().some((r) => matches(r, f))) {
+        only = false;
+        $("#saved").setAttribute("aria-pressed", "false");
+        notice(
+          t(
+            "No more saved matches. Showing the catalogue.|Подходящих избранных больше нет. Открыт каталог.",
+          ),
+        );
+      }
+      update();
+    }
   }
   if (b.id === "saved") {
+    if (!only && !data.rows.some((r) => saved.has(r.id))) {
+      notice(
+        t(
+          "Use the bookmark on a listing to save it.|Чтобы добавить объявление в избранное, нажмите закладку на карточке.",
+        ),
+      );
+      return;
+    }
     only = !only;
     b.setAttribute("aria-pressed", only);
-    results();
+    update();
   }
   if (b.id === "clear") {
     f = {};
@@ -331,16 +538,15 @@ document.addEventListener("change", (ev) => {
   if (b.checked) a.add(b.value);
   else a.delete(b.value);
   f[b.name] = [...a];
-  if (b.value === "singer") {
-    if (!b.checked) {
-      delete f.voices;
-      delete f.types;
-    }
-    filters();
-    $("input[value=singer]").focus();
+  if (b.value === "singer" && !b.checked) {
+    delete f.voices;
+    delete f.types;
   }
-  sync();
-  results();
+  const scroll = $(".panel").scrollTop;
+  update();
+  $(".panel").scrollTop = scroll;
+  const target = $(`.panel input[name="${b.name}"][value="${b.value}"]`);
+  target?.focus({ preventScroll: true });
 });
 async function init() {
   data = await api("catalog");
@@ -349,7 +555,11 @@ async function init() {
     const values = params
       .get(k)
       ?.split(",")
-      .filter((x) => Object.hasOwn(labels[k], x));
+      .filter(
+        (x) =>
+          Object.hasOwn(labels[k], x) ||
+          (k === "country" && /^[A-Z]{2}$/.test(x)),
+      );
     if (values?.length) f[k] = [...new Set(values)];
   }
   if (page === "all") params.set("all", "1");
@@ -380,6 +590,13 @@ async function init() {
     if (x.m) {
       const rows = data.rows.filter((r) => matches(r, x.p.filters)),
         sample = mail(rows, l, x.ad, x.m, x.off);
+      if (!rows.length)
+        $("#letter").previousElementSibling.textContent =
+          summary(x.p.filters) +
+          " · " +
+          t(
+            "Alert saved. No current matches. Test mode only.|Уведомление сохранено. Сейчас совпадений нет. Тестовый режим.",
+          );
       $("#letter").innerHTML = rows.length
         ? "<strong>" + sample.subject + "</strong>" + sample.body
         : `<a href="${base}/preferences#${x.m}">${t("Preferences|Настройки")}</a> · <a href="${base}/unsubscribe#${x.off}">${t("Unsubscribe|Отписаться")}</a>`;
@@ -389,6 +606,12 @@ async function init() {
   catalog();
   if (manage && params.has("saved")) notice(t("Saved|Сохранено"));
 }
-init().catch(
-  (err) => (main.innerHTML = back() + "<p>" + e(err.message) + "</p>"),
-);
+init().catch((err) => {
+  main.innerHTML =
+    back() +
+    "<p>" +
+    e(err.message) +
+    "</p>" +
+    `<button class="gold" id="retry">${t("Try again|Повторить")}</button>`;
+  $("#retry").onclick = () => location.reload();
+});

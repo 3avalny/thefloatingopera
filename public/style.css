@@ -938,3 +938,60 @@ pre {
 .brief + .fact {
   margin-top: auto;
 }
+#adjusted:not(:empty) {
+  color: var(--gold);
+  margin-top: 12px;
+  font-size: 15px;
+}
+.panel .alert-link {
+  width: 100%;
+  color: #65470a;
+  padding: 10px 0;
+  margin-top: 8px;
+  border-top: 1px solid #dad8cf;
+  border-radius: 0;
+  font-weight: 600;
+}
+#adjusted button,
+.view-matches {
+  color: var(--gold);
+  text-decoration: underline;
+}
+dialog:has(#alert-form) {
+  max-width: min(94vw, 560px);
+}
+#alert-form > label,
+#alert-form .gold {
+  display: block;
+  width: 100%;
+  margin: 16px 0;
+}
+#alert-form select {
+  max-width: 100%;
+  text-overflow: ellipsis;
+}
+#alert-form summary {
+  cursor: pointer;
+  color: var(--gold);
+  min-height: 44px;
+  padding: 8px 0;
+}
+#alert-form fieldset label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+}
+#alert-form #alert-summary {
+  margin: 0;
+}
+#alert-state {
+  margin: 12px 0;
+  padding: 14px;
+  background: #202e45;
+  border-radius: 8px;
+}
+.preview-note {
+  font-size: 14px;
+  color: #bbc4d2;
+}

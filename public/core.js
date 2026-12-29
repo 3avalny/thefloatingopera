@@ -57,6 +57,41 @@ export function matches(r, f) {
       f.country?.includes(r.country))
   );
 }
+// Test each alternative on its own. Countries and regions share one OR group.
+// A pianist listing cannot establish the availability of a singer's voice.
+export function available(rows, filters, key, value) {
+  const scope = { ...filters, [key]: [value] };
+  if (key === "country") delete scope.region;
+  if (key === "region") delete scope.country;
+  if (key === "types" || key === "voices") scope.roles = ["singer"];
+  return rows.some((row) => matches(row, scope));
+}
+
+// Resolve stale links in catalogue order. Keep only values contributing to
+// a match so unchecking one of several choices cannot strand the others.
+export function reconcile(rows, requested) {
+  const f = {};
+  for (const keys of [
+    ["roles"],
+    ["voices"],
+    ["types"],
+    ["kinds"],
+    ["region", "country"],
+  ]) {
+    if (["types", "voices"].includes(keys[0]) && !f.roles?.includes("singer"))
+      continue;
+    for (const key of keys) {
+      const values = requested[key]?.filter((x) => available(rows, f, key, x));
+      if (values?.length) f[key] = values;
+    }
+  }
+  const hits = rows.filter((r) => matches(r, f));
+  for (const key of Object.keys(f)) {
+    f[key] = f[key].filter((x) => available(hits, f, key, x));
+    if (!f[key].length) delete f[key];
+  }
+  return f;
+}
 export function day(zone = "UTC", now = Date.now()) {
   return new Intl.DateTimeFormat("sv-SE", { timeZone: zone }).format(now);
 }

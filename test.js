@@ -4,8 +4,93 @@ import { mkdtempSync, readFileSync } from "node:fs";
 import { spawn } from "node:child_process";
 import { chromium } from "playwright";
 import AxeBuilder from "@axe-core/playwright";
-import { matches, active, mail } from "./public/core.js";
+import {
+  matches,
+  active,
+  mail,
+  labels,
+  available,
+  reconcile,
+} from "./public/core.js";
 import seed from "./seed.js";
+test("country and region options only include matches for this voice and purpose", () => {
+  const f = {
+    roles: ["singer"],
+    voices: ["soprano"],
+    kinds: ["job", "audition"],
+  };
+  for (const [key, value] of [
+    ["region", "UK"],
+    ["country", "GB"],
+  ]) {
+    assert.equal(
+      available(seed, { ...f, region: ["EU"], country: ["US"] }, key, value),
+      false,
+    );
+    assert.deepEqual(reconcile(seed, { ...f, [key]: [value] }), f);
+  }
+  for (const code of ["FR", "US", "DE"])
+    assert.ok(available(seed, f, "country", code));
+  assert.ok(available(seed, { ...f, kinds: ["competition"] }, "country", "GB"));
+  assert.deepEqual(reconcile(seed, { ...f, country: ["GB", "US"] }), {
+    ...f,
+    country: ["US"],
+    kinds: ["audition"],
+  });
+  assert.equal(
+    available(
+      seed,
+      { roles: ["pianist", "singer"], kinds: ["job"], country: ["GB"] },
+      "voices",
+      "soprano",
+    ),
+    false,
+  );
+  assert.equal(
+    available(
+      seed,
+      { roles: ["singer"], types: ["chorus"], kinds: ["job"] },
+      "voices",
+      "soprano",
+    ),
+    false,
+  );
+  assert.ok(
+    available(
+      seed,
+      { roles: ["singer"], types: ["chorus"], kinds: ["job"] },
+      "voices",
+      "bass",
+    ),
+  );
+  assert.ok(
+    available(
+      seed,
+      { roles: ["singer"], country: ["FR"], kinds: ["job"] },
+      "voices",
+      "counter",
+    ),
+  );
+});
+test("every offered choice and every retained selection has a match", () => {
+  for (const voice of Object.keys(labels.voices))
+    for (const kind of Object.keys(labels.kinds))
+      for (const country of ["GB", "DE", "FR", "US"]) {
+        const f = reconcile(seed, {
+          roles: ["singer"],
+          voices: [voice],
+          kinds: [kind],
+          country: [country],
+        });
+        assert.ok(seed.some((r) => matches(r, f)));
+        for (const [key, values] of Object.entries(f))
+          for (const x of values) {
+            assert.ok(available(seed, f, key, x));
+            const removed = { ...f, [key]: values.filter((y) => y !== x) };
+            assert.ok(seed.some((r) => matches(r, removed)));
+          }
+      }
+});
 test("voice, region and expiration", () => {
   const solo = seed[1],
     r = seed.find((r) => r.id === "paris-b2");
@@ -81,6 +166,95 @@ test("isolated browser & API", async (t) => {
   await audit();
   await p.setViewportSize({ width: 390, height: 844 });
   const click = (s) => p.locator(s).first().click();
+  await click('[data-open="0"]');
+  await click('[value="singer"]');
+  await click('[value="soprano"]');
+  await click('[data-open="1"]');
+  await click('[value="job"]');
+  await click('[value="audition"]');
+  await click('[data-open="2"]');
+  assert.deepEqual(
+    await p
+      .locator(".panel input[name=country]")
+      .evaluateAll((els) => els.map((x) => x.value).sort()),
+    ["DE", "FR", "US"],
+  );
+  assert.equal(await p.locator("[value=UK]").count(), 0);
+  await click("[value=EU]");
+  await click("[value=US]");
+  await click('[data-open="-1"]');
+  await click('[data-remove="country:US"]');
+  await click("#clear");
+  await click('[data-open="2"]');
+  await click("[value=GB]");
+  await click('[data-open="0"]');
+  await click("[value=singer]");
+  await click("[value=soprano]");
+  await click('[data-open="1"]');
+  assert.deepEqual(
+    await p
+      .locator(".panel input")
+      .evaluateAll((els) => els.map((x) => x.value)),
+    ["competition"],
+  );
+  await p.goto(
+    base + "/ru?roles=singer&voices=soprano&kinds=job,audition&region=UK",
+  );
+  await p.waitForSelector("article");
+  assert.doesNotMatch(p.url(), /region/);
+  assert.match(await p.locator("#adjusted").innerText(), /Великобритания/);
+  await click("[data-alert=missing]");
+  assert.equal(await p.locator("#alert-form select").inputValue(), "GB");
+  assert.match(await p.locator("#alert-state").innerText(), /пока нет/);
+  await p.selectOption("#alert-form select", "FR");
+  await click(".view-matches");
+  assert.match(p.url(), /country=FR/);
+  await click('[data-open="2"]');
+  await click("[data-alert=new]");
+  await p.selectOption("#alert-form select", "KZ");
+  assert.match(await p.locator("#alert-summary").innerText(), /Сопрано/);
+  assert.match(await p.locator("#alert-state").innerText(), /пока нет/);
+  await p.fill("#alert-form [name=email]", "alert@example.test");
+  await click("#alert-form .gold");
+  await p.waitForSelector("dialog a.gold");
+  assert.match(await p.locator("dialog").innerText(), /Казахстан/);
+  await click("dialog a.gold");
+  await p.waitForSelector("#letter");
+  const settings = await p
+    .locator('a[href*="preferences"]')
+    .getAttribute("href");
+  const alert = await post("preferences", { token: settings.split("#")[1] });
+  assert.deepEqual(alert.p, {
+    lang: "ru",
+    freq: 0,
+    filters: {
+      country: ["KZ"],
+      roles: ["singer"],
+      voices: ["soprano"],
+      kinds: ["job", "audition"],
+    },
+  });
+  await click('a[href*="unsubscribe"]');
+  await p.waitForSelector("h1");
+  await p.goto(base + "/ru/listing/closed-test");
+  await click("[data-alert=new]");
+  await p.selectOption("#alert-form select", "GB");
+  await click(".view-matches");
+  await p.waitForSelector("article");
+  assert.match(p.url(), /country=GB/);
+  await p.goto(base + "/ru?roles=singer");
+  await p.waitForSelector("article");
+  await click("#clear");
+  await click("#saved");
+  assert.equal(await p.locator("#saved").getAttribute("aria-pressed"), "false");
+  await click('[data-save="scottish-repetiteur"]');
+  await click("#saved");
+  await click('[data-open="0"]');
+  assert.equal(await p.locator(".panel input").count(), 1);
+  await click('[data-open="-1"]');
+  await click('[data-save="scottish-repetiteur"]');
+  assert.equal(await p.locator("#saved").getAttribute("aria-pressed"), "false");
+  await p.goto(base + "/en");
   await click('[data-open="0"]');
   await click('[value="singer"]');
   await click('[value="tenor"]');
