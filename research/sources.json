@@ -260,9 +260,9 @@
     "country": null,
     "url": "https://www.musicalchairs.info/",
     "kind": "aggregator",
-    "status": "access_denied",
+    "status": "public_browser",
     "last_checked": "2026-12-29",
-    "notes": "Bot-protection access denied. No attempt to circumvent.",
+    "notes": "Opened public site in ordinary browser without login on 29 December 2026. Job lists, orchestra/opera-house directory and advertised RSS feeds visible; previous web fetch blocked. RSS polling not tested. Filter only opera-musician roles. See resource-catalog.md.",
     "next_check": "2026-12-30"
   },
   {
