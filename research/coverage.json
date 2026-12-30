@@ -1,0 +1,3566 @@
+{
+  "as_of": "2026-12-29",
+  "policy": "No country exclusions; institution membership is not evidence of individual website review. Countries marked partial are NOT exhaustive.",
+  "countries": [
+    {
+      "country": "AD",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "AE",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "AF",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "AG",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "AI",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "AL",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "AM",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "AO",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "AQ",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "AR",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "AS",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "AT",
+      "status": "partial_research",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "country": "AU",
+      "status": "partial_research",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "country": "AW",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "AX",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "AZ",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "BA",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "BB",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "BD",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "BE",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "BF",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "BG",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "BH",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "BI",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "BJ",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "BL",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "BM",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "BN",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "BO",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "BQ",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "BR",
+      "status": "partial_research",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "country": "BS",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "BT",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "BV",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "BW",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "BY",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "BZ",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "CA",
+      "status": "partial_research",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "country": "CC",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "CD",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "CF",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "CG",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "CH",
+      "status": "partial_research",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "country": "CI",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "CK",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "CL",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "CM",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "CN",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "CO",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "CR",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "CU",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "CV",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "CW",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "CX",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "CY",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "CZ",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "DE",
+      "status": "partial_research",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "country": "DJ",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "DK",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "DM",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "DO",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "DZ",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "EC",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "EE",
+      "status": "partial_research",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "country": "EG",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "EH",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "ER",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "ES",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "ET",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "FI",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "FJ",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "FK",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "FM",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "FO",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "FR",
+      "status": "partial_research",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "country": "GA",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "GB",
+      "status": "partial_research",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "country": "GD",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "GE",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "GF",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "GG",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "GH",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "GI",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "GL",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "GM",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "GN",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "GP",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "GQ",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "GR",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "GS",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "GT",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "GU",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "GW",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "GY",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "HK",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "HM",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "HN",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "HR",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "HT",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "HU",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "ID",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "IE",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "IL",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "IM",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "IN",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "IO",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "IQ",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "IR",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "IS",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "IT",
+      "status": "partial_research",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "country": "JE",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "JM",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "JO",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "JP",
+      "status": "partial_research",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "country": "KE",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "KG",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "KH",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "KI",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "KM",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "KN",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "KP",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "KR",
+      "status": "partial_research",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "country": "KW",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "KY",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "KZ",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "LA",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "LB",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "LC",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "LI",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "LK",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "LR",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "LS",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "LT",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "LU",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "LV",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "LY",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "MA",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "MC",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "MD",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "ME",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "MF",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "MG",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "MH",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "MK",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "ML",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "MM",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "MN",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "MO",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "MP",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "MQ",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "MR",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "MS",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "MT",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "MU",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "MV",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "MW",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "MX",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "MY",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "MZ",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "NA",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "NC",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "NE",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "NF",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "NG",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "NI",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "NL",
+      "status": "partial_research",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "country": "NO",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "NP",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "NR",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "NU",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "NZ",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "OM",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "PA",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "PE",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "PF",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "PG",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "PH",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "PK",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "PL",
+      "status": "partial_research",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "country": "PM",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "PN",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "PR",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "PS",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "PT",
+      "status": "partial_research",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "country": "PW",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "PY",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "QA",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "RE",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "RO",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "RS",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "RU",
+      "status": "partial_research",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "country": "RW",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "SA",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "SB",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "SC",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "SD",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "SE",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "SG",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "SH",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "SI",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "SJ",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "SK",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "SL",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "SM",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "SN",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "SO",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "SR",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "SS",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "ST",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "SV",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "SX",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "SY",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "SZ",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "TC",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "TD",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "TF",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "TG",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "TH",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "TJ",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "TK",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "TL",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "TM",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "TN",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "TO",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "TR",
+      "status": "partial_research",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "country": "TT",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "TV",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "TW",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "TZ",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "UA",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "UG",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "UM",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "US",
+      "status": "partial_research",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "country": "UY",
+      "status": "partial_research",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "country": "UZ",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "VA",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "VC",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "VE",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "VG",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "VI",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "VN",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "VU",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "WF",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "WS",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "YE",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "YT",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "ZA",
+      "status": "partial_research",
+      "last_checked": "2026-12-29"
+    },
+    {
+      "country": "ZM",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    },
+    {
+      "country": "ZW",
+      "status": "not_yet_reviewed",
+      "last_checked": null
+    }
+  ],
+  "queued_institutions": [
+    {
+      "name": "Hungarian State Opera",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "National Centre for the Performing Arts",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Irish National Opera",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Blackwater Valley Opera Festival",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Wexford Festival Opera",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "The Israeli Opera",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Fondazione Teatro Donizetti",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatro Comunale di Bologna",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Fondazione Haydn",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Fondazione Teatro Grande di Brescia",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "AsLiCo / Teatro Sociale di Como",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatro alla Scala",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Accademia Teatro alla Scala",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Fondazione Teatro Comunale di Modena",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Fondazione Teatro di San Carlo",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatro Massimo",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatro Regio Parma",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Rossini Opera Festival",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Fondazione I Teatri Reggio Emilia",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatro dell'Opera di Roma",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatro Regio Torino",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Palazzetto Bru Zane – Centre de musique romantique française",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatro La Fenice",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "New National Theatre, Tokyo",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Latvian National Opera and Ballet",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Klaipeda State Music Theatre",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Lithuanian National Opera and Ballet Theatre",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Dutch National Opera & Ballet",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "World Opera Lab",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Nederlandse Reisopera",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Opera Zuid",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "O. Festival for Opera. Music. Theatre.",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "OPERA2DAY",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Bergen National Opera",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Den Norske Opera og Ballett",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Opera Norge",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Trondheim Symfoniorkester",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Opera Bałtycka Gdansk",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatr Wielki - Opera Poznań",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatr Wielki - Polish National Opera",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatro Nacional de São Carlos",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Ópera do Castelo",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "SNG Opera in balet Ljubljana / Slovenian National Theatre Opera and Ballet Ljubljana",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Intermezzo Programaciones Musicales",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Gran Teatre del Liceu",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Festival de Perelada",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "ABAO. Asociación Bilbaína de Amigos de la Ópera",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatro Real",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Royal Opera House Muscat",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Drottningholms Slottsteater",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "GöteborgsOperan",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Wermland Opera Karlstad",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Malmö Opera och Musikteater",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Royal Swedish Opera",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Folkoperan",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "NorrlandsOperan",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Theater Basel",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Theater Orchester Biel Solothurn TOBS",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "NOF - Nouvel Opéra Fribourg",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Grand Théâtre de Genève",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Theater St. Gallen",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Opernhaus Zürich",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Directorate General of Turkish State Opera and Ballet",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Kharkiv National Academic Opera and Ballet Theatre",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Kyiv National Academic Operetta Theatre",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Open Opera Ukraine",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "L'viv National Academic Opera and Ballet Theatre",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "The Grange Festival",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Birmingham Opera Company",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Welsh National Opera",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Edinburgh International Festival",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Scottish Opera",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Glyndebourne",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Garsington Opera",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Opera North",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Royal Ballet & Opera",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Theatre Projects Consultants",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "English National Opera",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "National Opera Studio UK",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Opera Rara",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "ROSSINI in Wildbad",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Staatstheater Nürnberg",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Bayreuth Baroque",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "New Zealand Opera",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Opera Fuoco",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "National Opera of Ukraine",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Nationaltheater Mannheim",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Tampere Opera",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Opéra de Monte-Carlo",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Longborough Festival Opera",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Fondazione Mascarade Opera",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Croatian National Theatre Ivan pl. Zajc",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Òpera de Butxaca i Nova Creació –OBNC-",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Cape Town Opera",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "ATIT- Associazione Teatri Italiani di Tradizione",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Odessa Philharmonic Orchestra",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Opéra Grand Avignon",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Tokyo Nikikai Opera Foundation",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Luzerner Theater",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Réunion des Opéras de France",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Slovenian National Theatre Maribor",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Odessa Opera & Ballet Theater",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Staatsoper Hamburg",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "OperaExtravaganza",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Opera for Peace - LYVW",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Copenhagen Opera Festival",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Staatstheater am Gärtnerplatz",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Piccolo Opera Festival",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Festival della Valle d'Itria",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "National Opera & Ballet of North Macedonia",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Slovenské národné divadlo SND",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatre Principal de Palma",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Kyiv Municipal Academic Opera and Ballet Theatre",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatro Lirico di Cagliari",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatro G. Fraschini Pavia",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "The Queen Sonja Singing Competition",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Fondazione Teatro Comunale di Ferrara",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "English Touring Opera",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Staatstheater Regensburg",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Rame Lahaj International Opera Festival",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Opéra Toulon Provence Méditerranée",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Ukrainian National Tchaikovsky Academy of Music",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "South Bohemian Theatre - Jihočeské divadlo",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Génération Opéra",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "TAIT",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Moravian Theatre and Moravian Philharmonic",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "ÓPERA XXI, Asociación Española de teatros, festivales y temporadas de ópera",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Oper Halle",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Operomanija",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Tiroler Landestheater und Orchester GmbH | Innsbrucker Festwochen der Alten Musik",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Opéra de Tours",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Staatstheater Darmstadt",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Liz Mohn Stiftung",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "International Vocal Competition ’s-Hertogenbosch (IVC)",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Dnipro National Academic Opera and Ballet Theatre",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Dubai Opera",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Radio Romania",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Seoul Arts Centre",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Bühnen Bern",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Sasha Waltz & Guests",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Smetana's Litomysl National Festival",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Theater Aachen",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Opéra de Lausanne",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Opera Bridge Ukraine",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Opera Australia",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatro del Giglio",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Opernfestspiele Heidenheim",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Associazione Grupporiani/Compagnia Carlo Colla & Figli",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Concours de Genève International Music Competition",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Opera Śląska",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Daegu Opera House",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Warszawska Opera Kameralna - Warsaw Chamber Opera",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Opera Collective Ireland",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Miroirs Étendus",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Tanztheater Wuppertal Pina Bausch",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Opera Krakowska",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Den Andra Operan",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "International Opera Academy",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Fundació Victoria de los Ángeles",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Opera Națională Română Cluj-Napoca",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Małopolskie Centrum Kultury SOKÓŁ",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Het Geluid Maastricht",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "La Cité Bleue Genève",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Opera Națională București",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Biennale In Situ",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Insula Orchestra",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Städtische Theater Chemnitz",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Dutch National Opera Academy",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "State Opera and Ballet Theatre Astana Opera",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Daegu International Vocal Music Competition",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Theater Kiel",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "National Theater",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Semperoper Dresden",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Polska Opera Królewska - Polish Royal Opera",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "The Mirjam Helin International Singing Competition / Finnish Cultural Foundation",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "UK Opera Association",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Armenian National Opera and Ballet Theatre",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Opéra Biarritz",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Angers Nantes Opéra",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Eesti Kontsert - Saaremaa Opera Festival",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Hyogo Performing Arts Center",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "The Budapest Operetta & Musical Theatre",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Deutsches Nationaltheater und Staatskapelle Weimar",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Opera Națională Română din Iași",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Opera Naţională Română Timişoara",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Ente Concerti \"Marialisa De Carolis\" - Teatro di Tradizione",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Queen Elisabeth Competition",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Mecklenburgisches Staatstheater",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatro Xtremo",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Deutsche Oper Berlin",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Salzburger Festspiele",
+      "country": null,
+      "discovered_from": "https://opera-europa.org/members",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatro Colón de Buenos Aires",
+      "country": "AR",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatro del Bicentenario de San Juan",
+      "country": "AR",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Theatro Municipal de São Paulo",
+      "country": "BR",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Festival Amazonas de Ópera",
+      "country": "BR",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Cia Ópera São Paulo",
+      "country": "BR",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Theatro São Pedro",
+      "country": "BR",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Theatro Municipal de Rio de Janeiro",
+      "country": "BR",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Theatro da Paz de Belem",
+      "country": "BR",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatro Municipal de Santiago",
+      "country": "CL",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatro del Lago de Frutillar",
+      "country": "CL",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatro Regional Lucho Gatica de Rancagua",
+      "country": "CL",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatro Regional del Maule",
+      "country": "CL",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatro Biobío",
+      "country": "CL",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Compañía Lírica Disidente",
+      "country": "CL",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "CORCUDEC",
+      "country": "CL",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatro Mori y Famfest",
+      "country": "CL",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Ópera de Cámara de Chile",
+      "country": "CL",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Tryo Teatro Banda",
+      "country": "CL",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatro Mayor Julio Mario Santo Domingo de Bogotá",
+      "country": "CO",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "La Compañía Estable",
+      "country": "CO",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatro Metropolitano de Medellín",
+      "country": "CO",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Centro Nacional de las Artes Delia Zapata Olivella",
+      "country": "CO",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatro Sánchez Aguilar",
+      "country": "EC",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatro Nacional Sucre",
+      "country": "EC",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatro Real de Madrid",
+      "country": "ES",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Auditorio de Tenerife – Ópera de Tenerife",
+      "country": "ES",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatro de la Zarzuela",
+      "country": "ES",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Palau de les Arts Reina Sofía",
+      "country": "ES",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatro de la Maestranza",
+      "country": "ES",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Fundación Juan March",
+      "country": "ES",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Compañia Nacional de Ópera",
+      "country": "MX",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatro Macedonio Alcalá de Oaxaca",
+      "country": "MX",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Música UNAM",
+      "country": "MX",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Gran Teatro Nacional del Perú",
+      "country": "PE",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatro Municipal de Lima",
+      "country": "PE",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Sinfonía por el Perú",
+      "country": "PE",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Cascais Ópera – Concurso Internacional de Canto",
+      "country": "PT",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatro São Carlos",
+      "country": "PT",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Festival de Ópera de Óbidos",
+      "country": "PT",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatro Nacional Eduardo Brito",
+      "country": "DO",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatro Solís de Montevideo",
+      "country": "UY",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Auditorio Nacional del SODRE de Montevideo",
+      "country": "UY",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Teatro Teresa Carreño de Caracas",
+      "country": "VE",
+      "discovered_from": "https://www.operala.org/quienes-somos/",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Auditorium – Orchestre National de Lyon",
+      "country": "FR",
+      "discovered_from": "https://www.concerthallorganisation.eu/organisation",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Barbican Centre London",
+      "country": "GB",
+      "discovered_from": "https://www.concerthallorganisation.eu/organisation",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "B:Music – Town Hall & Symphony Hall Birmingham",
+      "country": "GB",
+      "discovered_from": "https://www.concerthallorganisation.eu/organisation",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "BOZAR Brussels",
+      "country": "BE",
+      "discovered_from": "https://www.concerthallorganisation.eu/organisation",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Calouste Gulbenkian Foundation",
+      "country": "PT",
+      "discovered_from": "https://www.concerthallorganisation.eu/organisation",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Casa da Música Porto",
+      "country": "PT",
+      "discovered_from": "https://www.concerthallorganisation.eu/organisation",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Cité de la musique – Philharmonie de Paris",
+      "country": "FR",
+      "discovered_from": "https://www.concerthallorganisation.eu/organisation",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Elbphilharmonie Hamburg",
+      "country": "DE",
+      "discovered_from": "https://www.concerthallorganisation.eu/organisation",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Festspielhaus Baden-Baden",
+      "country": "DE",
+      "discovered_from": "https://www.concerthallorganisation.eu/organisation",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Harpa Reykjavík",
+      "country": "IS",
+      "discovered_from": "https://www.concerthallorganisation.eu/organisation",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Het Concertgebouw Amsterdam",
+      "country": "NL",
+      "discovered_from": "https://www.concerthallorganisation.eu/organisation",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Kölner Philharmonie",
+      "country": "DE",
+      "discovered_from": "https://www.concerthallorganisation.eu/organisation",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Konserthuset Stockholm",
+      "country": "SE",
+      "discovered_from": "https://www.concerthallorganisation.eu/organisation",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Konzerthaus Dortmund",
+      "country": "DE",
+      "discovered_from": "https://www.concerthallorganisation.eu/organisation",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "L’Auditori Barcelona",
+      "country": "ES",
+      "discovered_from": "https://www.concerthallorganisation.eu/organisation",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Megaron – The Athens Concert Hall",
+      "country": "GR",
+      "discovered_from": "https://www.concerthallorganisation.eu/organisation",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Müpa Budapest",
+      "country": "HU",
+      "discovered_from": "https://www.concerthallorganisation.eu/organisation",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Musikverein Wien",
+      "country": "AT",
+      "discovered_from": "https://www.concerthallorganisation.eu/organisation",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "NOSPR Katowice",
+      "country": "PL",
+      "discovered_from": "https://www.concerthallorganisation.eu/organisation",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Palau de la Música Catalana",
+      "country": "ES",
+      "discovered_from": "https://www.concerthallorganisation.eu/organisation",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Philharmonie Luxembourg",
+      "country": "LU",
+      "discovered_from": "https://www.concerthallorganisation.eu/organisation",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "The Glasshouse International Centre for Music",
+      "country": "GB",
+      "discovered_from": "https://www.concerthallorganisation.eu/organisation",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    },
+    {
+      "name": "Wiener Konzerthaus",
+      "country": "AT",
+      "discovered_from": "https://www.concerthallorganisation.eu/organisation",
+      "official_url": null,
+      "opportunities_url": null,
+      "last_checked": null,
+      "status": "queued_individual_review"
+    }
+  ]
+}
