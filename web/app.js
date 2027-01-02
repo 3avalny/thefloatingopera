@@ -123,8 +123,11 @@ async function toggleTheme(){
 lamp.addEventListener('click',toggleTheme);
 matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change',theme);
 function toast(t){clearTimeout(toastTimer);toastNode.textContent=t;toastNode.classList.add('show');toastTimer=setTimeout(()=>toastNode.classList.remove('show'),2700)}
-function go(next,replace=false){closeModal();if(!replace&&next!==screen)hist.push({screen,scroll:window.scrollY});screen=next;render(true);window.scrollTo(0,0);if(next!=='home')main.focus({preventScroll:true})}
-function back(){closeModal();const h=hist.pop();if(h){screen=h.screen;render(true);window.scrollTo(0,h.scroll||0);main.focus({preventScroll:true})}else{screen=S.searches.length?'feed':'home';render(true);window.scrollTo(0,0)}}
+function go(next,replace=false){closeModal();if(!replace&&next!==screen)hist.push({screen,scroll:window.scrollY,detailId,sort,
+ ...(screen==='results'?{savedResults:{current:structuredClone(current),flow,editId}}:{})});screen=next;render(true);window.scrollTo(0,0);if(next!=='home')main.focus({preventScroll:true})}
+function back(){closeModal();const h=hist.pop();if(h){screen=h.screen;detailId=h.detailId;sort=h.sort;
+ if(h.savedResults)({current,flow,editId}=h.savedResults);
+ render(true);window.scrollTo(0,h.scroll||0);main.focus({preventScroll:true})}else{screen=S.searches.length?'feed':'home';render(true);window.scrollTo(0,0)}}
 function landing(){hist=[];go(S.searches.length?'feed':'home',true)}
 const nav=(step='',backText='Back')=>'<div class="navline">'+link('‹ '+backText,'back')+'<span>'+esc(step)+'</span></div>';
 const heading=(h,p='',k='')=>(k?'<p class="kicker">'+esc(k)+'</p>':'')+'<h1>'+esc(h)+'</h1>'+(p?'<p class="intro">'+esc(p)+'</p>':'');
@@ -185,21 +188,24 @@ function render(animate=false){
  const f={home:renderHome,spec:renderSpec,types:renderTypes,work:renderWork,results:renderResults,detail:renderDetail,saved:renderSaved,feed:renderFeed,editfeed:renderEditFeed}[screen]||renderHome;
  const focused=document.activeElement?.closest?.('[data-action]');const focusAction=focused?.dataset.action,focusValue=focused?.dataset.value;main.innerHTML=f();if(!animate&&focusAction&&focused&&!focused.isConnected){[...main.querySelectorAll('[data-action]')].find(el=>el.dataset.action===focusAction&&el.dataset.value===focusValue)?.focus({preventScroll:true})}main.classList.remove('enter');if(animate){void main.offsetWidth;main.classList.add('enter')}
 }
-function showModal(title,html){prevFocus=document.activeElement;modal={title};overlay.innerHTML='<div class="sheet-mask" '+a('dismiss')+'><section class="sheet" role="dialog" aria-modal="true" aria-label="'+esc(title)+'"><div class="sheet-title"><h2>'+esc(title)+'</h2><button class="iconbtn" '+a('close')+' aria-label="Close">×</button></div>'+html+'</section></div>';document.getElementById('menu').setAttribute('aria-expanded','true');overlay.querySelector('button')?.focus({preventScroll:true})}
-function closeModal(){if(!overlay.innerHTML)return;overlay.innerHTML='';modal=null;document.getElementById('menu').setAttribute('aria-expanded','false');if(prevFocus?.isConnected)prevFocus.focus({preventScroll:true});prevFocus=null}
+let filterDraft=null;
+function showModal(title,html){if(!overlay.innerHTML)prevFocus=document.activeElement;modal={title};overlay.innerHTML='<div class="sheet-mask" '+a('dismiss')+'><section class="sheet" role="dialog" aria-modal="true" aria-label="'+esc(title)+'"><div class="sheet-title"><h2>'+esc(title)+'</h2><button class="iconbtn" '+a('close')+' aria-label="Close">×</button></div>'+html+'</section></div>';document.getElementById('menu').setAttribute('aria-expanded','true');overlay.querySelector('button')?.focus({preventScroll:true})}
+function closeModal(){filterDraft=null;if(!overlay.innerHTML)return;overlay.innerHTML='';modal=null;document.getElementById('menu').setAttribute('aria-expanded','false');if(prevFocus?.isConnected)prevFocus.focus({preventScroll:true});prevFocus=null}
 function openMenu(){
  let items=[['Find opportunities','new-browse'],['Saved opportunities ('+S.bookmarks.length+')','saved'],...(screen==='results'&&current?[['Save this search','save-search']]:[]),['My Feed','feed'],['Appearance','appearance'],['Sign out','logout']];
  showModal('Menu','<div class="menu-list">'+items.map(([t,x])=>'<button '+a(x)+'><span>'+esc(t)+'</span><span>›</span></button>').join('')+'</div><p class="fine">The Floating Opera · Private preview</p>')
 }
 function themeMenu(){showModal('Appearance','<p class="intro">Use your device setting or choose a theme.</p><div class="options">'+option('System','Follow your device',S.theme==='system','theme','system',true)+option('Light','',S.theme==='light','theme','light',true)+option('Dark','',S.theme==='dark','theme','dark',true)+'</div>'+btn('Done','close'))}
 function showFilter(kind){
- const c=current;let html='';
+ const c=filterDraft??=structuredClone(current);let html='';
  if(kind==='work')return showModal('Solo or chorus?',workOptions(c,'filter-work'));
  if(kind==='countries'){let all=!c.countries.length;html='<p class="fine">Select countries or keep Worldwide.</p><div class="options">'+option('Worldwide','Any country',all,'filter-country','*')+COUNTRIES.map(k=>option(k,'',c.countries.includes(k),'filter-country',k)).join('')+'</div>'}
  else{const ts=typeList(c);html='<div class="options">'+ts.map(x=>option(x,'',c.types.includes(x),'filter-type',x)).join('')+option('All opportunities','Select every type',ts.every(x=>c.types.includes(x)),'filter-type','*')+'</div>'}
  showModal(kind==='countries'?'Country':'Opportunity type',html+btn('Show opportunities','close-filter',kind,'primary',kind==='types'&&!c.types.length))
 }
-function refreshModal(kind){const scroll=overlay.querySelector('.sheet')?.scrollTop||0;showFilter(kind);const sheet=overlay.querySelector('.sheet');if(sheet)sheet.scrollTop=scroll}
+function refreshModal(kind){const target=document.activeElement?.dataset;const scroll=overlay.querySelector('.sheet')?.scrollTop||0;showFilter(kind);const sheet=overlay.querySelector('.sheet');if(sheet){
+ if(target?.action)[...sheet.querySelectorAll('[data-action]')].find(b=>b.dataset.action===target.action&&b.dataset.value===target.value)?.focus({preventScroll:true});
+ sheet.scrollTop=scroll}}
 async function act(action,v,e){
  const inside=!!e?.target.closest('#overlay');
  if(action==='reload'){location.reload();return}
@@ -223,10 +229,15 @@ async function act(action,v,e){
  case 'filter-work':current.work=v;closeModal();render();break;
  case 'next-types':if(askWork(draft)){go('work');break}delete draft.work;
  case 'show-results':if(draft.types.length){if(askWork(draft))draft.work=work(draft);current={...draft,types:[...draft.types],countries:[...draft.countries]};go('results')}break;
- case 'filter':if(v==='types'&&!askWork(current))delete current.work;showFilter(v);break;
- case 'filter-country':{current.countries=v==='*'?[]:current.countries.includes(v)?current.countries.filter(x=>x!==v):[...current.countries,v];refreshModal('countries');render();break}
- case 'filter-type':{let ts=typeList(current);current.types=v==='*'?(ts.every(x=>current.types.includes(x))?[]:[...ts]):current.types.includes(v)?current.types.filter(x=>x!==v):[...current.types,v];refreshModal('types');render();break}
- case 'close-filter':if(current.types.length){closeModal();render();if(v==='types'&&askWork(current)&&!current.work){current.work='both';showFilter('work')}}break;
+ case 'filter':filterDraft=structuredClone(current);showFilter(v);break;
+ case 'filter-country':{filterDraft.countries=v==='*'?[]:filterDraft.countries.includes(v)?filterDraft.countries.filter(x=>x!==v):[...filterDraft.countries,v];refreshModal('countries');break}
+ case 'filter-type':{let ts=typeList(filterDraft);filterDraft.types=v==='*'?(ts.every(x=>filterDraft.types.includes(x))?[]:[...ts]):filterDraft.types.includes(v)?filterDraft.types.filter(x=>x!==v):[...filterDraft.types,v];refreshModal('types');break}
+ case 'close-filter':if(filterDraft?.types.length){
+ const needsChoice=!askWork(current)&&askWork(filterDraft);
+ current=filterDraft;if(!askWork(current))delete current.work;
+ closeModal();render();
+ if(needsChoice){current.work='both';showFilter('work')}
+ }break;
  case 'sort':sort=v;render();break;
  case 'detail':detailId=v;go('detail');break;
  case 'similar':{
