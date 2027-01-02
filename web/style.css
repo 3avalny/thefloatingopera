@@ -22,3 +22,4 @@ html.theme-fade,html.theme-fade *,html.theme-fade *::before,html.theme-fade *::a
 [data-role-icon="piano"]{--rolebg:#e9dbea}
 [data-role-icon="conducting"]{--rolebg:#eee1c8}
 a.primary{display:block;text-align:center;text-decoration:none}.cardtop>div,.cardtop h1{min-width:0;overflow-wrap:anywhere}.cardfoot{gap:12px;flex-wrap:wrap}.cardfoot .fine{flex:1 1 160px;overflow-wrap:anywhere}.summary dd{overflow-wrap:anywhere}
+.topbar[hidden]{display:none}#feedback a{color:inherit}
