@@ -23,3 +23,18 @@ html.theme-fade,html.theme-fade *,html.theme-fade *::before,html.theme-fade *::a
 [data-role-icon="conducting"]{--rolebg:#eee1c8}
 a.primary{display:block;text-align:center;text-decoration:none}.cardtop>div,.cardtop h1{min-width:0;overflow-wrap:anywhere}.cardfoot{gap:12px;flex-wrap:wrap}.cardfoot .fine{flex:1 1 160px;overflow-wrap:anywhere}.summary dd{overflow-wrap:anywhere}
 .topbar[hidden]{display:none}#feedback a{color:inherit}
+/* Allow translated labels, long names and narrow browser windows to wrap. */
+.rolegrid,.options,.actions{grid-template-columns:minmax(0,1fr)}
+.role-name,.option>span:first-child,.chip,.intro,.summary dd,.search-row>div,.cardfoot span,h1,h2,.navline>*{min-width:0;overflow-wrap:anywhere}
+.toolbar,.feed-header,.search-row{flex-wrap:wrap}
+.chip{max-width:100%;white-space:normal;min-height:44px}
+.sheet{overscroll-behavior:contain;padding-bottom:max(24px,env(safe-area-inset-bottom))}
+.sheet-title .iconbtn{min-width:44px;height:44px}
+@media(max-width:420px){
+ .summary .row{align-items:flex-start;flex-direction:column;gap:4px}
+ .summary dd{text-align:left}
+ .role{gap:10px;padding:14px}
+ .sheet{padding-inline:16px}
+ .cardtop{gap:10px}
+ .feed-header{gap:8px}
+}
