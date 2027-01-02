@@ -1,5 +1,37 @@
+async function authPost(action,data={}){
+ return fetch('/en/search/'+action,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data),cache:'no-store'});
+}
+function showLogin(key){
+ const main=document.getElementById('main');
+ document.querySelector('.topbar').hidden=true;
+ main.innerHTML='<p class="kicker">The Floating Opera</p><h1>Private preview</h1><form id="login"><div class="field"><label for="address">Email address</label><input required type="email" id="address" autocomplete="email" maxlength="254"></div><p class="intro">Open the link in this browser within 10 minutes. Allow essential cookies to stay signed in.</p><button class="primary">Email me a sign-in link</button></form><p id="feedback" role="status"></p>';
+ const form=document.getElementById('login'),feedback=document.getElementById('feedback');
+ if(key)form.innerHTML='<p class="intro">Continue in the browser where you requested this link.</p><button class="primary">Confirm sign-in</button>';
+ const button=form.querySelector('button');
+ form.onsubmit=async e=>{
+  e.preventDefault();button.disabled=true;
+  feedback.textContent='Please wait…';
+  try{
+   const result=await authPost(key?'confirm':'request',key?{key}:{email:document.getElementById('address').value});
+   if(result.status===204){location.replace('/en/search');return}
+   if(result.status===202){
+    button.textContent='Resend link';
+    feedback.textContent='If this address has access, check your inbox. Use the latest link in this browser.';
+   }else if(result.status===429)feedback.textContent='Too many requests. Please try again in 10 minutes.';
+   else if(result.status===503)feedback.textContent='Email sign-in is currently unavailable. No link was sent.';
+   else if(key)feedback.innerHTML='Link invalid or expired. <a href="/en/search">Request a new link</a>';
+   else feedback.textContent='Please check your email address and try again.';
+  }catch{feedback.textContent='Please check your connection and try again.'}
+  finally{button.disabled=false}
+ };
+}
+
 async function start(){
+const key=new URLSearchParams(location.hash.slice(1)).get('confirm');
+if(key){history.replaceState(null,'','/en/search');return showLogin(key)}
+
 const response=await fetch('/en/search/listings',{cache:'no-store'});
+if(response.status===401)return showLogin();
 if(!response.ok)throw Error('Unavailable');
 const records=await response.json();
 const profileURL='/en/search/profile';
@@ -156,7 +188,7 @@ function render(animate=false){
 function showModal(title,html){prevFocus=document.activeElement;modal={title};overlay.innerHTML='<div class="sheet-mask" '+a('dismiss')+'><section class="sheet" role="dialog" aria-modal="true" aria-label="'+esc(title)+'"><div class="sheet-title"><h2>'+esc(title)+'</h2><button class="iconbtn" '+a('close')+' aria-label="Close">×</button></div>'+html+'</section></div>';document.getElementById('menu').setAttribute('aria-expanded','true');overlay.querySelector('button')?.focus({preventScroll:true})}
 function closeModal(){if(!overlay.innerHTML)return;overlay.innerHTML='';modal=null;document.getElementById('menu').setAttribute('aria-expanded','false');if(prevFocus?.isConnected)prevFocus.focus({preventScroll:true});prevFocus=null}
 function openMenu(){
- let items=[['Find opportunities','new-browse'],['Saved opportunities ('+S.bookmarks.length+')','saved'],...(screen==='results'&&current?[['Save this search','save-search']]:[]),['My Feed','feed'],['Appearance','appearance']];
+ let items=[['Find opportunities','new-browse'],['Saved opportunities ('+S.bookmarks.length+')','saved'],...(screen==='results'&&current?[['Save this search','save-search']]:[]),['My Feed','feed'],['Appearance','appearance'],['Sign out','logout']];
  showModal('Menu','<div class="menu-list">'+items.map(([t,x])=>'<button '+a(x)+'><span>'+esc(t)+'</span><span>›</span></button>').join('')+'</div><p class="fine">The Floating Opera · Private preview</p>')
 }
 function themeMenu(){showModal('Appearance','<p class="intro">Use your device setting or choose a theme.</p><div class="options">'+option('System','Follow your device',S.theme==='system','theme','system',true)+option('Light','',S.theme==='light','theme','light',true)+option('Dark','',S.theme==='dark','theme','dark',true)+'</div>'+btn('Done','close'))}
@@ -217,6 +249,11 @@ async function act(action,v,e){
  case 'edit-search':{const s=S.searches.find(x=>x.id===v);if(s){draft={...s,types:[...s.types],countries:[...s.countries]};editId=s.id;flow='edit';go('spec')}break}
  case 'remove-search':showModal('Remove this search?','<p class="intro">This search will be removed from My Feed. Your bookmarks will stay saved.</p><div class="actions">'+btn('Remove saved search','remove-confirm',v)+btn('Keep search','close','','secondary')+'</div>');break;
  case 'remove-confirm':if(await commit({searches:S.searches.filter(s=>s.id!==v)})){closeModal();render();toast('Search removed')}break;
+ case 'logout':{
+  closeModal();
+  try{const result=await authPost('logout');if(result.status!==204)throw Error();location.replace('/en/search')}
+  catch{toast('Could not sign out. Please try again.')}
+  break}
  case 'appearance':themeMenu();break;
  case 'theme':if(await commit({theme:v})){theme();themeMenu()}break;
  }
