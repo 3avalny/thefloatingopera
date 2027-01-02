@@ -1,0 +1,212 @@
+async function start(){
+const response=await fetch('/en/search/listings',{cache:'no-store'});
+if(!response.ok)throw Error('Unavailable');
+const records=await response.json();
+'use strict';
+const KEY='floating-search-v2';
+const today=()=>Date.parse(new Date().toISOString().slice(0,10));
+const listings=records.map(x=>({...x,deadline:Date.parse(x.deadline),published:x.published?Date.parse(x.published):null}));
+const TYPES=['Jobs & Auditions','Competitions','Young Artist Programmes','Masterclasses & Training','Residencies'];
+const roles=[
+ {id:'singing',name:'Singing',icon:'🎙',color:'#dce6f3',subtitle:'Opera singers & choristers',specs:['Soprano','Mezzo-soprano','Contralto','Countertenor','Tenor','Baritone','Bass-baritone','Bass']},
+ {id:'piano',name:'Piano & Vocal Coaching',icon:'🎹',color:'#e9dbea',subtitle:'Répétiteurs, vocal coaches & accompanists',specs:['Répétiteur','Vocal coach','Accompanist']},
+ {id:'conducting',name:'Conducting',icon:'✧',color:'#eee1c8',subtitle:'Opera conductors & chorus masters',specs:['Opera conductor','Opera chorus master']},
+];
+const roleBy=id=>roles.find(x=>x.id===id)||roles[0];
+const typeList=s=>s?.role==='composition'?[...TYPES,'Commissions']:TYPES;
+const allSpecs=s=>{const available=roleBy(s.role).specs;return s.spec==='*'?[...available]:available.filter(v=>Array.isArray(s.spec)?s.spec.includes(v):s.spec===v)};
+const storedSpec=(role,values)=>{const available=roleBy(role).specs,chosen=available.filter(v=>values.includes(v));return !chosen.length?'':chosen.length===available.length?'*':chosen.length===1?chosen[0]:chosen};
+const label=s=>{const chosen=allSpecs(s);return chosen.length===roleBy(s.role).specs.length&&chosen.length>1?(s.role==='singing'?'All voices':roleBy(s.role).name):chosen.join(' · ')};
+const workLabels={solo:'Solo only',chorus:'Chorus only',both:'Both solo and chorus'};
+const askWork=s=>s.role==='singing'&&s.types.includes(TYPES[0]);
+const work=s=>askWork(s)?s.work||'both':'both';
+function accepts(s,x){
+ const sections=x.match[s.role]||{};
+ const wanted=allSpecs(s);
+ return Object.entries(sections).some(([section,options])=>
+  (x.type!==TYPES[0]||work(s)==='both'||work(s)===section)&&options.some(v=>wanted.includes(v)));
+}
+function workOptions(s,action){
+ return '<div class="options">'+Object.entries(workLabels).map(([k,t])=>option(t,'',work(s)===k,action,k)).join('')+'</div>';
+}
+function renderWork(){
+ return nav('Step 4 of 4')+heading('Solo or chorus?','This choice applies only to Jobs & Auditions.',label(draft))+workOptions(draft,'pick-work')+btn('Show opportunities','show-results');
+}
+const COUNTRIES=[...new Set(listings.map(x=>x.country))].sort();
+const main=document.getElementById('main'),overlay=document.getElementById('overlay'),toastNode=document.getElementById('toast');
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const a=(action,value='')=>'data-action="'+esc(action)+'" data-value="'+esc(value)+'"';
+const btn=(text,action,value='',cls='primary',disabled=false)=>'<button class="'+cls+'" '+a(action,value)+(disabled?' disabled':'')+'>'+text+'</button>';
+const link=(text,action,value='',cls='linkbtn')=>btn(text,action,value,cls);
+const uid=()=>Math.random().toString(36).slice(2,10);
+const fresh=()=>({theme:'system',bookmarks:[],account:false,searches:[]});
+function load(){
+ try{
+  const d=JSON.parse(localStorage.getItem(KEY)||'null');if(!d)return fresh();
+  const state=fresh();for(const k of ['theme','bookmarks','account','searches'])if(k in d)state[k]=d[k];
+  const rename=s=>s==='Chorus conductor'?'Opera chorus master':s;
+  state.searches=(state.searches||[]).filter(s=>roles.some(r=>r.id===s.role)).map(s=>({...s,spec:Array.isArray(s.spec)?storedSpec(s.role,s.spec.map(rename)):rename(s.spec)})).filter(s=>allSpecs(s).length);
+  return state;
+ }catch(e){return fresh()}
+}
+let S=load(),screen=S.account?'feed':'home',hist=[],draft=null,current=null,flow='browse',editId=null,detailId=null,sort='deadline',regIntent='feed',modal=null,toastTimer,prevFocus=null;
+const catalog=()=>listings;
+const persist=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const date=t=>new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(t));
+const lamp=document.getElementById('lamp');
+let fadeTimer;
+function theme(){const mode=S.theme==='system'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):S.theme;const root=document.documentElement;
+ if(root.dataset.theme!==mode){
+  root.classList.add('theme-fade');
+  clearTimeout(fadeTimer);
+  fadeTimer=setTimeout(()=>root.classList.remove('theme-fade'),260);
+  root.dataset.theme=mode;
+ }
+ lamp.title=mode==='dark'?'Switch to light mode':'Switch to dark mode';
+ lamp.setAttribute('aria-label',lamp.title);
+}
+function toggleTheme(){
+ S.theme=document.documentElement.dataset.theme==='dark'?'light':'dark';
+ theme();persist();
+}
+lamp.addEventListener('click',toggleTheme);
+matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change',theme);
+function toast(t){clearTimeout(toastTimer);toastNode.textContent=t;toastNode.classList.add('show');toastTimer=setTimeout(()=>toastNode.classList.remove('show'),2700)}
+function go(next,replace=false){closeModal();if(!replace&&next!==screen)hist.push({screen,scroll:window.scrollY});screen=next;render(true);window.scrollTo(0,0);if(next!=='home')main.focus({preventScroll:true})}
+function back(){closeModal();const h=hist.pop();if(h){screen=h.screen;render(true);window.scrollTo(0,h.scroll||0);main.focus({preventScroll:true})}else{screen=S.account?'feed':'home';render(true);window.scrollTo(0,0)}}
+function landing(){hist=[];go(S.account?'feed':'home',true)}
+const nav=(step='',backText='Back')=>'<div class="navline">'+link('‹ '+backText,'back')+'<span>'+esc(step)+'</span></div>';
+const heading=(h,p='',k='')=>(k?'<p class="kicker">'+esc(k)+'</p>':'')+'<h1>'+esc(h)+'</h1>'+(p?'<p class="intro">'+esc(p)+'</p>':'');
+function option(text,desc,on,action,val,radio=false,disabled=false){return '<button class="option'+(on?' selected':'')+'" '+a(action,val)+' aria-pressed="'+on+'"'+(disabled?' disabled':'')+'><span>'+esc(text)+(desc?'<span class="detail">'+esc(desc)+'</span>':'')+'</span><span class="'+(radio?'radio-dot':'checkbox')+(on?' checked':'')+'" aria-hidden="true">'+(on?'✓':'')+'</span></button>'}
+const summaryRows=rows=>'<dl class="summary">'+rows.map(([k,v])=>'<div class="row"><dt>'+esc(k)+'</dt><dd>'+esc(v)+'</dd></div>').join('')+'</dl>';
+function newSearch(role){return {id:uid(),role,spec:'',types:[],countries:[]}}
+function description(s){return (s.countries.length?s.countries.join(', '):'Worldwide')+' · '+(s.types.length===typeList(s).length?'All opportunities':s.types.length?s.types.join(', ') : 'Choose types')+(askWork(s)?' · '+workLabels[work(s)]:'')}
+function sameSearch(x,y){return work(x)===work(y)&&x.role===y.role&&allSpecs(x).join('|')===allSpecs(y).join('|')&&x.types.slice().sort().join('|')===y.types.slice().sort().join('|')&&x.countries.slice().sort().join('|')===y.countries.slice().sort().join('|')}
+function saveCurrent(){
+ const chosen={...current,types:[...current.types],countries:[...current.countries]};
+ if(!S.account){regIntent='search';go('register');return}
+ if(editId){
+   const old=S.searches.find(s=>s.id===editId);chosen.id=editId;S.searches=S.searches.map(s=>s.id===editId?chosen:s);
+   editId=null;
+ }else if(!S.searches.some(s=>sameSearch(s,chosen))){chosen.id=uid();S.searches.push(chosen)}
+ persist();current={...chosen};flow='browse';hist=[];go('feed',true);toast('Search saved to My Feed')
+}
+function matched(s){return catalog().filter(x=>x.deadline>today()&&accepts(s,x)&&s.types.includes(x.type)&&(!s.countries.length||s.countries.includes(x.country)))}
+function sorted(items){return [...items].sort((x,y)=>(sort==='deadline'?0:(y.published||0)-(x.published||0))||x.deadline-y.deadline||x.id.localeCompare(y.id))}
+function feedItems(){const map=new Map();S.searches.forEach(s=>matched(s).forEach(x=>map.set(x.id,x)));return sorted([...map.values()])}
+function card(x,expired=false){
+ const saved=S.bookmarks.includes(x.id);
+ return '<article class="card"><div class="cardtop"><div><p class="category">'+esc(x.type)+'</p><h3><button '+a('detail',x.id)+'>'+esc(x.title)+'</button></h3><p>'+esc(x.company)+' · '+esc(x.city)+', '+esc(x.country)+'</p></div><button class="bookmark'+(saved?' on':'')+'" '+a('bookmark',x.id)+' aria-label="'+(saved?'Remove bookmark':'Save opportunity')+'" aria-pressed="'+saved+'">'+(saved?'♥':'♡')+'</button></div><div class="date">'+(expired?'<span class="status expired">Deadline passed</span>':'Deadline · <strong>'+date(x.deadline)+'</strong>')+'</div>'+(x.published?'<div class="meta">Published '+date(x.published)+'</div>':'')+'<div class="cardfoot"><span class="fine">'+esc(x.pay)+'</span>'+link('View details','detail',x.id)+'</div></article>'
+}
+function toolbar(){return '<div class="toolbar"><span class="muted small"><strong>Sort by</strong></span><div class="seg"><button '+a('sort','deadline')+' class="'+(sort==='deadline'?'on':'')+'" aria-pressed="'+(sort==='deadline')+'">Deadline</button><button '+a('sort','newest')+' class="'+(sort==='newest'?'on':'')+'" aria-pressed="'+(sort==='newest')+'">Newest</button></div></div>'}
+function renderHome(){
+ return heading('Find opportunities in…','Choose one area to get started.')+'<div class="rolegrid">'+roles.map(r=>'<button class="role" '+a('role',r.id)+'><span class="role-icon" data-role-icon="'+r.id+'" aria-hidden="true"><span>'+r.icon+'</span></span><span class="role-name">'+esc(r.name)+'<small>'+esc(r.subtitle)+'</small></span><span class="chev" aria-hidden="true">›</span></button>').join('')+'</div>'
+}
+function renderSpec(){
+ const r=roleBy(draft.role),chosen=allSpecs(draft),multi=r.id==='singing',all=chosen.length===r.specs.length;
+ return nav(multi?'Step 2':'Step 2 of 3')+heading(multi?'Which voice types?':'Which specialisation?',multi?'Select as many as you like.':'Choose one. You can add another search later.',r.name)+'<div class="options">'+r.specs.map(v=>option(v,'',chosen.includes(v),'spec',v,!multi)).join('')+(r.specs.length>1?option(multi?'All voices':'All specialisations',multi?'Select every voice type':'See every specialisation in this area',all,'spec','*',!multi):'')+'</div>'+btn('Continue','to-types','','primary',!chosen.length)
+}
+function renderTypes(){
+ const ts=typeList(draft),all=ts.every(t=>draft.types.includes(t));
+ return nav(draft.role==='singing'?'Step 3':'Step 3 of 3')+heading('What kind of opportunity?','Select as many as you like.',label(draft))+'<div class="options">'+ts.map(t=>option(t,'',draft.types.includes(t),'toggle-type',t)).join('')+option('All opportunities','Select every type',all,'all-types')+'</div>'+btn(askWork(draft)?'Continue':'Show opportunities','next-types','','primary',draft.types.length===0)
+}
+function renderResults(){
+ const items=sorted(matched(current));
+ const adding=flow==='add'||flow==='edit';
+ return nav('Results','Edit search')+heading(label(current),items.length+' matching '+(items.length===1?'opportunity':'opportunities'))+'<div class="chips">'+btn(current.types.length===typeList(current).length?'All opportunities':current.types.length===1?esc(current.types[0]):current.types.length+' opportunity types','filter','types','chip active')+(askWork(current)?btn(workLabels[work(current)],'filter','work','chip active'):'')+btn(current.countries.length?esc(current.countries.length===1?current.countries[0]:current.countries.length+' countries'):'Worldwide','filter','countries','chip')+'</div>'+toolbar()+(adding?'<div class="actions" >'+btn(flow==='edit'?'Update saved search':'Add to My Feed','save-search')+'</div>':'')+(items.length?items.map(x=>card(x)).join(''):'<div class="empty"><h2>No matches yet</h2><p>You can change your filters or save this search to see new opportunities when they appear.</p>'+(!adding?'<div class="actions">'+btn('Save this search','save-search','','secondary')+'</div>':'')+'</div>')
+}
+function renderDetail(){
+ const x=catalog().find(y=>y.id===detailId);if(!x)return renderHome();
+ return nav('Opportunity')+'<p class="kicker">'+esc(x.type)+'</p><div class="cardtop"><h1>'+esc(x.title)+'</h1><button class="bookmark '+(S.bookmarks.includes(x.id)?'on':'')+'" '+a('bookmark',x.id)+' aria-label="Save or remove opportunity" aria-pressed="'+S.bookmarks.includes(x.id)+'">'+(S.bookmarks.includes(x.id)?'♥':'♡')+'</button></div><p class="intro">'+esc(x.company)+' · '+esc(x.city)+', '+esc(x.country)+'</p>'+summaryRows([['Specialisation',x.specialization],['Deadline',date(x.deadline)],['Published',x.published?date(x.published):'Not stated'],['Payment',x.pay]])+'<div class="section"><h2>About this opportunity</h2><p >'+esc(x.description||'See the original listing for requirements and application details.')+'</p></div><div class="actions">'+'<a class="primary" target="_blank" rel="noopener noreferrer" href="'+esc(x.source)+'">View original listing ↗</a>'+btn('Explore similar opportunities','similar',x.id,'secondary')+'</div><p class="fine center">Check eligibility and closing times with the organiser.</p>'
+}
+function renderSaved(){
+ const items=S.bookmarks.map(id=>catalog().find(x=>x.id===id)).filter(Boolean),now=items.filter(x=>x.deadline>today()),old=items.filter(x=>x.deadline<=today());
+ return nav()+heading('Saved opportunities',now.length+' active '+(now.length===1?'opportunity':'opportunities'))+(now.length?now.map(x=>card(x)).join(''):'<div class="empty"><h2>No active bookmarks</h2><p>Save opportunities using the heart on each card.</p></div>')+(old.length?'<details><summary>Expired opportunities ('+old.length+')</summary>'+old.map(x=>card(x,true)).join('')+'</details>':'')+(!S.account?'<div class="notice"><h3>Your opportunities. One feed.</h3><p>Create a free account to save searches and find new matches every time you return.</p><div class="actions">'+btn('Create a free account','register','feed')+'</div></div>':'')+(items.length===0?'<div class="actions">'+btn('Find opportunities','new-browse','','secondary')+'</div>':'')
+}
+function renderRegister(){return nav()+heading('Create your free account','Save your searches and bookmarks.')+'<div class="field"><label for="email">Email address</label><input id="email" type="email" autocomplete="off" value="demo@example.test" readonly><p class="fine">A demo email is provided. No real address is collected or contacted.</p></div>'+btn('Continue with email','reg-check')+'<p class="fine center">This is a simulated sign-in.</p>'}
+function renderRegCheck(){return nav()+heading('Check your inbox','In the real service, a secure sign-in link would arrive by email.')+'<div class="notice"><strong>Demo inbox</strong><p>Open the simulated confirmation link to create your test account.</p></div>'+btn('Confirm demo account','reg-done')}
+function renderWelcome(){return '<div class="successmark" aria-hidden="true">✓</div>'+heading(S.searches.length?'Your personal feed is ready!':'Your account is ready!',S.searches.length?'Your search is saved. New matches will appear in My Feed.':'Create your first search to build a personal feed.')+'<div class="actions">'+btn(S.searches.length?'View My Feed':'Create your first search',S.searches.length?'feed':'new-add')+'</div>'}
+function renderFeed(){
+ const items=feedItems();return '<div class="feed-header"><h1>My Feed</h1>'+link('Edit my feed','edit-feed')+'</div><p class="intro">'+items.length+' matching '+(items.length===1?'opportunity':'opportunities')+'</p>'+(S.searches.length?'<div class="chips">'+S.searches.map(s=>btn(esc(label(s)),'single-feed',s.id,'chip')).join('')+'</div>':'')+(S.searches.length?toolbar():'')+(items.length?items.map(x=>card(x)).join(''):'<div class="empty"><h2>'+(!S.searches.length?'Your feed starts here':'No matching opportunities yet')+'</h2><p>'+(!S.searches.length?'Add a search for a role or specialisation that interests you.':'New matches will appear automatically. Your searches are saved.')+'</p><div class="actions">'+btn(!S.searches.length?'Add your first search':'Edit my feed',!S.searches.length?'new-add':'edit-feed')+'</div></div>')
+}
+function renderEditFeed(){
+ return nav()+heading('Edit my feed','Manage your saved searches.')+S.searches.map(s=>'<div class="search-row"><div><h3>'+esc(label(s))+'</h3><p class="fine">'+esc(description(s))+'</p><div>'+link('Edit','edit-search',s.id)+link('Remove','remove-search',s.id,'linkbtn dangertext')+'</div></div><span class="pill">Saved</span></div>').join('')+'<div class="actions">'+btn('Add another search','new-add')+'</div>'+link('Done','feed','','linkbtn center')
+}
+function render(animate=false){
+ theme();persist();const sc=document.getElementById('saved-count');sc.textContent=S.bookmarks.length;document.getElementById('saved').classList.toggle('has-saves',S.bookmarks.length>0);
+ const f={home:renderHome,spec:renderSpec,types:renderTypes,work:renderWork,results:renderResults,detail:renderDetail,saved:renderSaved,register:renderRegister,regcheck:renderRegCheck,welcome:renderWelcome,feed:renderFeed,editfeed:renderEditFeed}[screen]||renderHome;
+ const focused=document.activeElement?.closest?.('[data-action]');const focusAction=focused?.dataset.action,focusValue=focused?.dataset.value;main.innerHTML=f();if(!animate&&focusAction&&focused&&!focused.isConnected){[...main.querySelectorAll('[data-action]')].find(el=>el.dataset.action===focusAction&&el.dataset.value===focusValue)?.focus({preventScroll:true})}main.classList.remove('enter');if(animate){void main.offsetWidth;main.classList.add('enter')}
+}
+function showModal(title,html){prevFocus=document.activeElement;modal={title};overlay.innerHTML='<div class="sheet-mask" '+a('dismiss')+'><section class="sheet" role="dialog" aria-modal="true" aria-label="'+esc(title)+'"><div class="sheet-title"><h2>'+esc(title)+'</h2><button class="iconbtn" '+a('close')+' aria-label="Close">×</button></div>'+html+'</section></div>';document.getElementById('menu').setAttribute('aria-expanded','true');overlay.querySelector('button')?.focus({preventScroll:true})}
+function closeModal(){if(!overlay.innerHTML)return;overlay.innerHTML='';modal=null;document.getElementById('menu').setAttribute('aria-expanded','false');if(prevFocus?.isConnected)prevFocus.focus({preventScroll:true});prevFocus=null}
+function openMenu(){
+ let items=[['Find opportunities','new-browse'],['Saved opportunities ('+S.bookmarks.length+')','saved'],...(screen==='results'&&current?[['Save this search','save-search']]:[]),...(S.account?[['My Feed','feed']]:[['Create a free account','register']]),['Appearance','appearance']];
+ showModal('Menu','<div class="menu-list">'+items.map(([t,x])=>'<button '+a(x)+'><span>'+esc(t)+'</span><span>›</span></button>').join('')+'</div><p class="fine">The Floating Opera · Private preview</p>')
+}
+function themeMenu(){showModal('Appearance','<p class="intro">Use your device setting or choose a theme.</p><div class="options">'+option('System','Follow your device',S.theme==='system','theme','system',true)+option('Light','',S.theme==='light','theme','light',true)+option('Dark','',S.theme==='dark','theme','dark',true)+'</div>'+btn('Done','close'))}
+function showFilter(kind){
+ const c=current;let html='';
+ if(kind==='work')return showModal('Solo or chorus?',workOptions(c,'filter-work'));
+ if(kind==='countries'){let all=!c.countries.length;html='<p class="fine">Select countries or keep Worldwide.</p><div class="options">'+option('Worldwide','Any country',all,'filter-country','*')+COUNTRIES.map(k=>option(k,'',c.countries.includes(k),'filter-country',k)).join('')+'</div>'}
+ else{const ts=typeList(c);html='<div class="options">'+ts.map(x=>option(x,'',c.types.includes(x),'filter-type',x)).join('')+option('All opportunities','Select every type',ts.every(x=>c.types.includes(x)),'filter-type','*')+'</div>'}
+ showModal(kind==='countries'?'Country':'Opportunity type',html+btn('Show opportunities','close-filter',kind,'primary',kind==='types'&&!c.types.length))
+}
+function refreshModal(kind){const scroll=overlay.querySelector('.sheet')?.scrollTop||0;showFilter(kind);const sheet=overlay.querySelector('.sheet');if(sheet)sheet.scrollTop=scroll}
+function act(action,v,e){
+ const inside=!!e?.target.closest('#overlay');
+ switch(action){
+ case 'back':if(screen==='results'&&['types','work'].includes(hist.at(-1)?.screen)){draft={...current};if(hist.at(-1).screen==='work'&&!askWork(current))hist.pop()}back();break;
+ case 'close':closeModal();break;
+ case 'dismiss':if(e.target.classList.contains('sheet-mask'))closeModal();break;
+ case 'new-browse':flow='browse';editId=null;draft=null;go('home');break;
+ case 'new-add':flow='add';editId=null;draft=null;go('home');break;
+ case 'role':draft=newSearch(v);go('spec');break;
+ case 'spec':{
+   if(draft.role==='singing'){const chosen=allSpecs(draft),available=roleBy(draft.role).specs;draft.spec=storedSpec(draft.role,v==='*'?(chosen.length===available.length?[]:available):chosen.includes(v)?chosen.filter(x=>x!==v):[...chosen,v])}
+   else draft.spec=v;
+   render();break;
+ }
+ case 'to-types':if(draft&&allSpecs(draft).length)go('types');break;
+ case 'toggle-type':draft.types=draft.types.includes(v)?draft.types.filter(x=>x!==v):[...draft.types,v];render();break;
+ case 'all-types':{const ts=typeList(draft);draft.types=ts.every(x=>draft.types.includes(x))?[]:[...ts];render();break}
+ case 'pick-work':draft.work=v;render();break;
+ case 'filter-work':current.work=v;closeModal();render();break;
+ case 'next-types':if(askWork(draft)){go('work');break}delete draft.work;
+ case 'show-results':if(draft.types.length){if(askWork(draft))draft.work=work(draft);current={...draft,types:[...draft.types],countries:[...draft.countries]};go('results')}break;
+ case 'filter':if(v==='types'&&!askWork(current))delete current.work;showFilter(v);break;
+ case 'filter-country':{current.countries=v==='*'?[]:current.countries.includes(v)?current.countries.filter(x=>x!==v):[...current.countries,v];refreshModal('countries');render();break}
+ case 'filter-type':{let ts=typeList(current);current.types=v==='*'?(ts.every(x=>current.types.includes(x))?[]:[...ts]):current.types.includes(v)?current.types.filter(x=>x!==v):[...current.types,v];refreshModal('types');render();break}
+ case 'close-filter':if(current.types.length){closeModal();render();if(v==='types'&&askWork(current)&&!current.work){current.work='both';showFilter('work')}}break;
+ case 'sort':sort=v;render();break;
+ case 'detail':detailId=v;go('detail');break;
+ case 'similar':{
+ const x=catalog().find(y=>y.id===v);
+ const valid=Object.keys(x.match).filter(k=>Object.values(x.match[k]).flat().length);
+ const role=valid.includes(current?.role)?current.role:valid[0];
+ const options=Object.values(x.match[role]).flat();
+ const prior=current?.role===role?allSpecs(current).filter(t=>options.includes(t)):[];
+ flow='browse';editId=null;current={...newSearch(role),spec:storedSpec(role,prior.length?prior:options),types:[...TYPES]};go('results');break}
+ case 'bookmark':{const had=S.bookmarks.includes(v);S.bookmarks=had?S.bookmarks.filter(x=>x!==v):[...S.bookmarks,v];persist();render();toast(had?'Removed from Saved opportunities':S.hintSeen?'Opportunity saved':'Saved. Use the heart in the header to view bookmarks.');S.hintSeen=true;persist();break}
+ case 'saved':go('saved');break;
+ case 'save-search':saveCurrent();break;
+ case 'register':regIntent=v||'feed';go('register');break;
+ case 'reg-check':go('regcheck');break;
+ case 'reg-done':S.account=true;if(regIntent==='search'&&current&&!S.searches.some(x=>sameSearch(x,current))){const cp={...current,id:uid(),types:[...current.types],countries:[...current.countries]};S.searches.push(cp);current=cp}persist();hist=[];go('welcome',true);break;
+ case 'feed':if(S.account){hist=[];go('feed',true)}else{regIntent='feed';go('register')}break;
+ case 'edit-feed':go('editfeed');break;
+ case 'single-feed':{const s=S.searches.find(x=>x.id===v);if(s){current={...s,types:[...s.types],countries:[...s.countries]};flow='browse';editId=s.id;go('results')}break}
+ case 'edit-search':{const s=S.searches.find(x=>x.id===v);if(s){draft={...s,types:[...s.types],countries:[...s.countries]};editId=s.id;flow='edit';go('spec')}break}
+ case 'remove-search':showModal('Remove this search?','<p class="intro">This search will be removed from My Feed. Your bookmarks will stay saved.</p><div class="actions">'+btn('Remove saved search','remove-confirm',v)+btn('Keep search','close','','secondary')+'</div>');break;
+ case 'remove-confirm':S.searches=S.searches.filter(s=>s.id!==v);persist();closeModal();render();toast('Search removed');break;
+ case 'appearance':themeMenu();break;
+ case 'theme':S.theme=v;theme();persist();themeMenu();break;
+ }
+ if(inside&&['save-search','register'].includes(action))closeModal()
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-action]');if(b&&!b.disabled){if(b.dataset.action==='dismiss'&&e.target!==b)return;act(b.dataset.action,b.dataset.value,e)}});
+document.getElementById('home').addEventListener('click',landing);document.getElementById('saved').addEventListener('click',()=>go('saved'));document.getElementById('menu').addEventListener('click',()=>overlay.innerHTML?closeModal():openMenu());
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&overlay.innerHTML)closeModal();if(e.key==='Tab'&&overlay.innerHTML){const fs=[...overlay.querySelectorAll('button:not(:disabled),a,input,select')];if(fs.length){const first=fs[0],last=fs.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}}});
+render();
+
+}
+start().catch(()=>{document.getElementById('main').innerHTML='<h1>Search unavailable</h1><p>Please reload the page to try again.</p><a href="/en/search">Reload search</a>'});
