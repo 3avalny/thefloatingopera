@@ -13,12 +13,22 @@ for(const role of roles){
  assert.equal(screen,'results');
  console.log(role.id,matched(current).length);
 }
+act('filter','types');act('filter-type','*');
+assert.equal(filterDraft.types.length,0);
+act('close');assert.deepEqual(current.types,TYPES);
+act('filter','countries');act('filter-country','UK');act('close');
+assert.deepEqual(current.countries,[]);
+act('filter','countries');act('filter-country','UK');act('close-filter','countries');
+assert.deepEqual(current.countries,['UK']);
+const original=structuredClone(current);
 for(const x of listings){
  assert(!card(x).includes('1970'));
  act('detail',x.id);
  assert(main.innerHTML.includes(esc(x.source)));
  act('similar',x.id);
  assert(matched(current).includes(x));
+ act('back');assert.equal(screen,'detail');assert.equal(detailId,x.id);
+ act('back');assert.equal(screen,'results');assert.deepEqual(current,original);
 }
 for(let i=1;i<256;i++){
  const spec=roles[0].specs.filter((v,j)=>i&(1<<j));
