@@ -1,8 +1,9 @@
 const fs=require('node:fs'),assert=require('node:assert/strict');
+const profile={searches:[],theme:"system",bookmarks:[],revision:0};
 const records=JSON.parse(fs.readFileSync(0,'utf8'));
 const noop=()=>{},el={classList:{toggle:noop,remove:noop,add:noop},focus:noop,setAttribute:noop,addEventListener:noop,querySelector:noop,dataset:{}};
 const document={getElementById:()=>({...el}),addEventListener:noop,documentElement:el},window={scrollTo:noop},matchMedia=()=>({});
-const script=fs.readFileSync('web/app.js','utf8').split('const records=await response.json();')[1].split('\n}\nstart().catch')[0];
+const script=fs.readFileSync('web/app.js','utf8').split('const profile=await profileResponse.json();')[1].split('\n}\nstart().catch')[0];
 const test=`
 render();
 for(const role of roles){
